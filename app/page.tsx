@@ -62,7 +62,7 @@ export default function HomePage() {
       <section className="programs-section" id="programs">
         <div className="section-wrap programs-heading"><div><div className="section-kicker"><span>02 /</span> {t.programTag}</div><h2>{t.programTitle}</h2></div><p>{t.programText}</p></div>
         <div className="program-grid">
-          <a className="program-card carthage-card" href="/programs/carthage-care" aria-label="Carthage Care — cross-border clinic and emergency coordination">
+          <a className="program-card carthage-card" href="https://carthage-care.vercel.app" aria-label="Carthage Care — cross-border clinic and emergency coordination">
             <div className="program-card-top"><span className="program-label">{t.featured}</span><span className="card-arrow" aria-hidden="true">↗</span></div>
             <div className="carthage-logo"><span className="carthage-emblem">C<span>+</span></span><span className="carthage-name">CARTHAGE<br /><b>CARE</b></span></div>
             <div className="program-card-bottom"><div><h3>{t.carthage}</h3><p>{t.carthageText}</p></div><span className="learn-link">{t.learn} <span aria-hidden="true">→</span></span></div>
