@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useState } from "react";
 
 type Language = "EN" | "FR" | "AR";
@@ -25,7 +26,7 @@ export default function HomePage() {
   return (
     <main>
       <header className="site-header">
-        <a className="wordmark" href="#home" aria-label={t.home}><span className="wordmark-symbol">g.</span><span>{t.mark}</span></a>
+        <a className="wordmark" href="#home" aria-label={t.home}><Image src="/images/gharmax-full-logo.jpg" alt="" width={910} height={617} priority className="wordmark-full-logo" /></a>
         <nav className="main-nav" aria-label="Main navigation">
           <a href="#about">{t.about}</a><a href="#programs">{t.programs}</a><a href="#quote">{t.quote}</a><a href="#contact">{t.contact}</a>
         </nav>
