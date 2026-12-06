@@ -26,7 +26,7 @@ export default function HomePage() {
   return (
     <main>
       <header className="site-header">
-        <a className="wordmark" href="#home" aria-label={t.home}><Image src="/images/gharmax-full-logo.jpg" alt="" width={910} height={617} priority className="wordmark-full-logo" /></a>
+        <a className="wordmark" href="#home" aria-label={t.home}><Image src="/images/gharmax-attached-logo.png" alt="" width={1093} height={264} priority className="wordmark-full-logo" /></a>
         <nav className="main-nav" aria-label="Main navigation">
           <a href="#about">{t.about}</a><a href="#programs">{t.programs}</a><a href="#quote">{t.quote}</a><a href="#contact">{t.contact}</a>
         </nav>
