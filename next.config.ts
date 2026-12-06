@@ -1,6 +1,18 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  async rewrites() {
+    return [
+      {
+        source: "/carthage-care",
+        destination: "https://carthage-care.vercel.app",
+      },
+      {
+        source: "/carthage-care/:path*",
+        destination: "https://carthage-care.vercel.app/:path*",
+      },
+    ];
+  },
   async headers() {
     return [{
       source: "/(.*)",
