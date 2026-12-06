@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 120" role="img" aria-labelledby="title">
+  <title id="title">GHARMAX</title>
+  <text x="0" y="96" fill="#1f2926" font-family="Arial, Helvetica, sans-serif" font-size="96" font-weight="800" letter-spacing="-4">GHARMA</text>
+  <g fill="#315a4b">
+    <path d="M428 21h31l119 87h-38z" />
+    <path d="M568 21h-34l-118 87h38z" />
+    <path d="M527 4h31l-31 23h-31z" />
+  </g>
+</svg>
