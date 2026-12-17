@@ -18,9 +18,6 @@ type PageCopy = {
   carthageBody: string;
   nextProduct: string;
   nextProductBody: string;
-  contactEyebrow: string;
-  contactTitle: string;
-  contactBody: string;
   contactLink: string;
   slogan: string;
   rightsReserved: string;
@@ -46,9 +43,6 @@ const copy: Record<Language, PageCopy> = {
     carthageBody: "Cross-border clinic and emergency coordination for patients and care teams.",
     nextProduct: "Coming soon",
     nextProductBody: "More connected-care tools are on the way.",
-    contactEyebrow: "Contact us",
-    contactTitle: "Let’s make care move forward.",
-    contactBody: "Have a partnership, question, or idea to discuss? We’d love to hear from you.",
     contactLink: "Get in touch",
     slogan: "Care, connected.",
     rightsReserved: "All rights reserved.",
@@ -68,9 +62,6 @@ const copy: Record<Language, PageCopy> = {
     carthageBody: "Coordination transfrontalière des cliniques et des urgences pour les patients et les équipes de soins.",
     nextProduct: "Bientôt disponible",
     nextProductBody: "D’autres outils pour des soins connectés arrivent bientôt.",
-    contactEyebrow: "Contactez-nous",
-    contactTitle: "Faisons avancer les soins.",
-    contactBody: "Un partenariat, une question ou une idée à partager ? Écrivez-nous.",
     contactLink: "Nous contacter",
     slogan: "Le soin, mieux connecté.",
     rightsReserved: "Tous droits réservés.",
@@ -90,9 +81,6 @@ const copy: Record<Language, PageCopy> = {
     carthageBody: "تنسيق العيادات والطوارئ عبر الحدود للمرضى وفرق الرعاية.",
     nextProduct: "قريباً",
     nextProductBody: "المزيد من أدوات الرعاية المترابطة قريباً.",
-    contactEyebrow: "تواصل معنا",
-    contactTitle: "لنجعل الرعاية تتقدم.",
-    contactBody: "لديك شراكة أو سؤال أو فكرة؟ يسعدنا أن نسمع منك.",
     contactLink: "ابدأ التواصل",
     slogan: "رعاية مترابطة.",
     rightsReserved: "جميع الحقوق محفوظة.",
@@ -185,12 +173,21 @@ export default function HomepageContent() {
           <h2 className={styles.sectionTitle} id="products-title">{t.productsTitle}</h2>
         </div>
         <div className={styles.productGrid}>
-          <a className={`${styles.productCard} ${styles.featuredCard}`} href="https://carthage-care.vercel.app" aria-label={`${t.carthageTitle}: ${t.carthageBody}`}>
+          <a
+            className={`${styles.productCard} ${styles.featuredCard}`}
+            href="https://carthage-care.vercel.app"
+            aria-label={`${t.carthageTitle}: ${t.carthageBody}`}
+          >
             <span className={styles.cardStatus}>{t.featured}</span>
-            <Image className={styles.carthageLogo} src="/images/carthage-care-logo.jpg" alt="Carthage Care logo" width={212} height={290} />
+            <Image
+              className={styles.carthageLogo}
+              src="/images/carthage-care-logo.jpg"
+              alt="Carthage Care logo"
+              width={212}
+              height={290}
+            />
             <div className={styles.cardCopy}>
               <h3>{t.carthageTitle}</h3>
-              <p>{t.carthageBody}</p>
             </div>
           </a>
           {futurePrograms.map((program) => (
@@ -198,24 +195,27 @@ export default function HomepageContent() {
               <span className={styles.cardStatus}>{t.inDevelopment}</span>
               <div className={styles.futureCopy}>
                 <h3>{t.nextProduct}</h3>
-                <p>{t.nextProductBody}</p>
               </div>
             </article>
           ))}
         </div>
       </section>
 
-      <section className={styles.contactSection} id="contact" aria-labelledby="contact-title">
+      <section className={styles.contactSection} id="contact" aria-label="Contact">
         <div className={styles.contactRow}>
           <div className={styles.contactContent}>
-            <p className={styles.eyebrow}>{t.contactEyebrow}</p>
-            <h2 className={styles.sectionTitle} id="contact-title">{t.contactTitle}</h2>
-            <p className={styles.sectionBody}>{t.contactBody}</p>
-            <a className={styles.contactLink} href="mailto:info@gharmax.com?subject=Hello%20Gharmax">{t.contactLink}</a>
+            <a className={styles.contactLink} href="mailto:info@gharmax.com?subject=Hello%20Gharmax">
+              {t.contactLink}
+            </a>
           </div>
           <div className={styles.languageSwitch} role="group" aria-label={t.languageLabel}>
             {(["EN", "FR", "AR"] as Language[]).map((item) => (
-              <button key={item} type="button" aria-pressed={language === item} onClick={() => setLanguage(item)}>
+              <button
+                key={item}
+                type="button"
+                aria-pressed={language === item}
+                onClick={() => setLanguage(item)}
+              >
                 {item}
               </button>
             ))}
