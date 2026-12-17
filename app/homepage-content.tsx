@@ -158,7 +158,7 @@ export default function HomepageContent() {
         <a className={styles.heroLink} href="#about" aria-label={t.continueToAbout}>
           <Image
             className={styles.heroLogo}
-            src="/images/gharmax-attached-logo.png"
+            src="/images/gharmax-full-logo.svg"
             alt="GHARMAX logo"
             width={1093}
             height={264}
