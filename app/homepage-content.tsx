@@ -1,12 +1,12 @@
 "use client";
 
-import Image from "next/image";
+import type { CSSProperties } from "react";
 import { useEffect, useState } from "react";
 import styles from "./homepage.module.css";
 
 type Language = "EN" | "FR" | "AR";
 
-type PageCopy = {
+interface PageCopy {
   aboutEyebrow: string;
   aboutTitle: string;
   aboutBody: string[];
@@ -24,7 +24,7 @@ type PageCopy = {
   continueToAbout: string;
   homeHeading: string;
   languageLabel: string;
-};
+}
 
 const copy: Record<Language, PageCopy> = {
   EN: {
@@ -52,16 +52,20 @@ const copy: Record<Language, PageCopy> = {
   },
   FR: {
     aboutEyebrow: "À propos de Gharmax",
-    aboutTitle: "Des soins mieux connectés, avec attention.",
-    aboutBody: ["Gharmax crée des logiciels réfléchis pour la logistique et la coordination des soins, conçus autour des personnes qui en dépendent."],
+    aboutTitle: "Des solutions fiables, conçues pour servir",
+    aboutBody: [
+      "Chez Gharmax, nous créons des logiciels qui travaillent aussi dur que celles et ceux qui les utilisent. En tant qu’entreprise technologique dédiée au développement d’applications sur mesure et de solutions logicielles évolutives, nous faisons le lien entre une ingénierie complexe et un design intuitif. Qu’il s’agisse de concevoir l’architecture back-end d’entreprises en croissance ou d’imaginer des expériences numériques fluides pour le grand public, notre objectif reste le même : transformer des idées ambitieuses en produits fiables et performants.",
+      "Nous intervenons aussi bien sur le marché B2B que B2C parce que nous sommes convaincus qu’un grand logiciel doit résoudre de vrais problèmes à chaque niveau. Pour les entreprises, nous livrons des plateformes sur mesure qui fluidifient les opérations, automatisent les flux de travail et ouvrent de nouvelles perspectives de croissance. Pour les particuliers, nous concevons des applications engageantes et centrées sur l’humain qui simplifient le quotidien et se démarquent sur un marché concurrentiel. En évoluant dans ces deux univers, notre équipe apporte la simplicité d’usage grand public aux outils professionnels et la fiabilité professionnelle aux applications du quotidien.",
+      "Ce qui distingue Gharmax, c’est notre engagement à bâtir des solutions fiables et durables. Nous ne nous contentons pas d’écrire du code : nous collaborons étroitement avec nos clients et écoutons nos utilisateurs afin de garantir que chaque solution reste adaptable, sécurisée et prête à évoluer avec la technologie. Animée par la curiosité et ancrée dans l’exécution concrète, Gharmax tient une promesse simple : des solutions fiables, conçues pour servir.",
+    ],
     productsEyebrow: "Produits et services",
-    productsTitle: "Des outils pour rapprocher les soins.",
+    productsTitle: "Applications gérées par Gharmax.",
     featured: "Disponible",
     inDevelopment: "En développement",
     carthageTitle: "Carthage Care",
     carthageBody: "Coordination transfrontalière des cliniques et des urgences pour les patients et les équipes de soins.",
     nextProduct: "Bientôt disponible",
-    nextProductBody: "D’autres outils pour des soins connectés arrivent bientôt.",
+    nextProductBody: "D’autres outils de soins connectés arrivent prochainement.",
     contactLink: "Nous contacter",
     slogan: "Le soin, mieux connecté.",
     rightsReserved: "Tous droits réservés.",
@@ -71,29 +75,32 @@ const copy: Record<Language, PageCopy> = {
   },
   AR: {
     aboutEyebrow: "عن قرماكس",
-    aboutTitle: "رعاية صحية مترابطة، باهتمام.",
-    aboutBody: ["تطوّر قرماكس برمجيات مدروسة للخدمات اللوجستية والتنسيق الصحي، تتمحور حول الأشخاص الذين يعتمدون عليها."],
+    aboutTitle: "حلول موثوقة، بُنيت لخدمتك",
+    aboutBody: [
+      "في قرماكس، نبني برمجيات تعمل بجدّية توازي جهد الأشخاص الذين يعتمدون عليها. وبصفتنا شركة تقنية متخصصة في تطوير التطبيقات المخصصة والحلول البرمجية القابلة للتوسع، نربط بين الهندسة المتقدمة والتصميم السلس والبديهي. وسواء كنا نصمّم الأنظمة الخلفية للشركات النامية أو نبتكر تجارب رقمية متكاملة للأفراد، يظل هدفنا واحداً: تحويل الأفكار الطموحة إلى منتجات موثوقة وعالية الأداء.",
+      "نعمل في قطاعي الأعمال (B2B) والأفراد (B2C) لأننا نؤمن بأن البرمجيات المتميزة ينبغي أن تحل مشكلات حقيقية على كل المستويات. فبالنسبة للشركات، نقدّم منصات مصممة خصيصاً لتبسيط العمليات وأتمتة المهام وفتح آفاق جديدة للنمو. وبالنسبة للأفراد، نطوّر تطبيقات تفاعلية تركز على المستخدم لتسهيل الحياة اليومية والتميّز في سوق مزدحم. ومن خلال الجمع بين المجالين، يقدّم فريقنا سهولة الاستخدام التي يتوقعها الأفراد في أدوات الشركات، والموثوقية المؤسسية في التطبيقات اليومية.",
+      "ما يميّز قرماكس هو التزامنا ببناء حلول موثوقة تدوم على المدى الطويل. فنحن لا نكتب الأكواد البرمجية فحسب؛ بل نشرك عملاءنا ونصغي إلى مستخدمينا لضمان أن يظل كل حل قابلاً للتكيف وآمناً وجاهزاً للتوسع مع تطور التقنية. وبشغف الاستكشاف وتنفيذ عملي راسخ، تلتزم قرماكس بوعد واضح: حلول موثوقة، بُنيت لخدمتك.",
+    ],
     productsEyebrow: "المنتجات والخدمات",
-    productsTitle: "أدوات تقرّب الرعاية.",
+    productsTitle: "تطبيقات تديرها قرماكس.",
     featured: "متاح",
     inDevelopment: "قيد التطوير",
     carthageTitle: "Carthage Care",
     carthageBody: "تنسيق العيادات والطوارئ عبر الحدود للمرضى وفرق الرعاية.",
     nextProduct: "قريباً",
-    nextProductBody: "المزيد من أدوات الرعاية المترابطة قريباً.",
-    contactLink: "ابدأ التواصل",
+    nextProductBody: "المزيد من أدوات الرعاية المترابطة في الطريق.",
+    contactLink: "تواصل معنا",
     slogan: "رعاية مترابطة.",
     rightsReserved: "جميع الحقوق محفوظة.",
-    continueToAbout: "تابع إلى نبذة عن قرماكس",
+    continueToAbout: "الانتقال إلى نبذة عن قرماكس",
     homeHeading: "قرماكس — رعاية مترابطة.",
     languageLabel: "اختر اللغة",
   },
 };
 
-const futurePrograms = ["future-one", "future-two", "future-three", "future-four"];
-
 export default function HomepageContent() {
   const [language, setLanguage] = useState<Language>("EN");
+  const [scrollProgress, setScrollProgress] = useState(0);
   const t = copy[language];
 
   useEffect(() => {
@@ -102,130 +109,150 @@ export default function HomepageContent() {
   }, [language]);
 
   useEffect(() => {
-    const logo = document.querySelector<HTMLElement>(`.${styles.heroLink}`);
-    if (!logo) return;
+    let frameId = 0;
 
-    let frame = 0;
-    let progress = 0;
-    let target = 0;
-
-    const updateTarget = () => {
-      target = Math.min(1, Math.max(0, window.scrollY / (window.innerHeight * 0.82)));
-      if (!frame) frame = window.requestAnimationFrame(animate);
+    const updateScrollProgress = () => {
+      frameId = 0;
+      const transitionDistance = Math.max(window.innerHeight * 0.65, 320);
+      const nextProgress = Math.min(Math.max(window.scrollY / transitionDistance, 0), 1);
+      setScrollProgress(nextProgress);
     };
 
-    const animate = () => {
-      progress += (target - progress) * 0.085;
-      if (Math.abs(target - progress) < 0.001) progress = target;
-      const startWidth = Math.min(window.innerWidth * 0.84, 1080);
-      const endWidth = window.innerWidth <= 640 ? 142 : 164;
-      logo.style.width = `${startWidth + (endWidth - startWidth) * progress}px`;
-      logo.style.top = `${window.innerHeight / 2 + (38 - window.innerHeight / 2) * progress}px`;
-      if (progress !== target) {
-        frame = window.requestAnimationFrame(animate);
-      } else {
-        frame = 0;
+    const onScroll = () => {
+      if (!frameId) {
+        frameId = window.requestAnimationFrame(updateScrollProgress);
       }
     };
 
-    updateTarget();
-    window.addEventListener("scroll", updateTarget, { passive: true });
-    window.addEventListener("resize", updateTarget);
+    updateScrollProgress();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll, { passive: true });
 
     return () => {
-      window.removeEventListener("scroll", updateTarget);
-      window.removeEventListener("resize", updateTarget);
-      window.cancelAnimationFrame(frame);
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
+      if (frameId) {
+        window.cancelAnimationFrame(frameId);
+      }
     };
   }, []);
 
+  const logoStyle = {
+    "--logo-top": `calc(50% * ${1 - scrollProgress} + 38px * ${scrollProgress})`,
+    "--logo-width": `calc(min(84vw, 1080px) * ${1 - scrollProgress} + min(220px, 42vw) * ${scrollProgress})`,
+  } as CSSProperties;
+
   return (
-    <main className={styles.site}>
-      <section className={styles.hero} id="home" aria-label="GHARMAX">
-        <h1 className={styles.visuallyHidden}>{t.homeHeading}</h1>
-        <a className={styles.heroLink} href="#about" aria-label={t.continueToAbout}>
-          <Image
-            className={styles.heroLogo}
+    <div className={styles.site}>
+      <h1 className={styles.visuallyHidden}>{t.homeHeading}</h1>
+
+      <section className={styles.hero} aria-label="GHARMAX">
+        <a
+          href="#about"
+          className={styles.heroLink}
+          style={logoStyle}
+          aria-label={t.continueToAbout}
+        >
+          <img
             src="/images/gharmax-full-logo.svg"
-            alt="GHARMAX logo"
-            width={1093}
-            height={264}
-            priority
+            alt="GHARMAX"
+            className={styles.heroLogo}
           />
         </a>
       </section>
 
-      <section className={styles.aboutSection} id="about" aria-labelledby="about-title">
+      <section id="about" className={styles.aboutSection} aria-labelledby="about-title">
         <div className={styles.sectionContent}>
           <p className={styles.eyebrow}>{t.aboutEyebrow}</p>
-          <h2 className={styles.sectionTitle} id="about-title">{t.aboutTitle}</h2>
+          <h2 id="about-title" className={styles.sectionTitle}>
+            {t.aboutTitle}
+          </h2>
           <div className={styles.aboutBody}>
-            {t.aboutBody.map((paragraph) => (
-              <p className={styles.sectionBody} key={paragraph}>{paragraph}</p>
+            {t.aboutBody.map((paragraph, index) => (
+              <p key={index} className={styles.sectionBody}>
+                {paragraph}
+              </p>
             ))}
           </div>
         </div>
       </section>
 
-      <section className={styles.productsSection} id="products" aria-labelledby="products-title">
+      <section
+        id="products"
+        className={styles.productsSection}
+        aria-labelledby="products-title"
+      >
         <div className={styles.productsHeading}>
           <p className={styles.eyebrow}>{t.productsEyebrow}</p>
-          <h2 className={styles.sectionTitle} id="products-title">{t.productsTitle}</h2>
+          <h2 id="products-title" className={styles.sectionTitle}>
+            {t.productsTitle}
+          </h2>
         </div>
+
         <div className={styles.productGrid}>
           <a
+            href="https://carthage-care.vercel.app/"
+            target="_blank"
+            rel="noreferrer"
             className={`${styles.productCard} ${styles.featuredCard}`}
-            href="https://carthage-care.vercel.app"
-            aria-label={`${t.carthageTitle}: ${t.carthageBody}`}
           >
             <span className={styles.cardStatus}>{t.featured}</span>
-            <Image
+            <img
+              src="/images/carthage-care-logo.svg"
+              alt={t.carthageTitle}
               className={styles.carthageLogo}
-              src="/images/carthage-care-logo.jpg"
-              alt="Carthage Care logo"
-              width={212}
-              height={290}
             />
             <div className={styles.cardCopy}>
               <h3>{t.carthageTitle}</h3>
+              <p>{t.carthageBody}</p>
             </div>
           </a>
-          {futurePrograms.map((program) => (
-            <article className={`${styles.productCard} ${styles.futureCard}`} key={program}>
+
+          {[1, 2, 3, 4].map((slot) => (
+            <div key={slot} className={styles.productCard}>
               <span className={styles.cardStatus}>{t.inDevelopment}</span>
               <div className={styles.futureCopy}>
                 <h3>{t.nextProduct}</h3>
+                <p>{t.nextProductBody}</p>
               </div>
-            </article>
+            </div>
           ))}
         </div>
       </section>
 
-      <section className={styles.contactSection} id="contact" aria-label="Contact">
+      <section id="contact" className={styles.contactSection} aria-label={t.contactLink}>
         <div className={styles.contactRow}>
           <div className={styles.contactContent}>
-            <a className={styles.contactLink} href="mailto:info@gharmax.com?subject=Hello%20Gharmax">
+            <a href="mailto:hello@gharmax.com" className={styles.contactLink}>
               {t.contactLink}
             </a>
           </div>
-          <div className={styles.languageSwitch} role="group" aria-label={t.languageLabel}>
-            {(["EN", "FR", "AR"] as Language[]).map((item) => (
+
+          <div
+            className={styles.languageSwitch}
+            role="group"
+            aria-label={t.languageLabel}
+          >
+            {(["EN", "FR", "AR"] as const).map((lang) => (
               <button
-                key={item}
+                key={lang}
                 type="button"
-                aria-pressed={language === item}
-                onClick={() => setLanguage(item)}
+                aria-pressed={language === lang}
+                onClick={() => setLanguage(lang)}
               >
-                {item}
+                {lang}
               </button>
             ))}
           </div>
         </div>
+
         <footer className={styles.footer}>
-          <p className={styles.copyright}>© 2026 GHARMAX . All rights reserved.</p>
-          <p className={styles.footerSlogan}>Reliable Solutions, Built to Serve</p>
+          <p className={styles.copyright}>
+            © 2026 GHARMAX. {t.rightsReserved}
+          </p>
+          <p className={styles.footerSlogan}>{t.aboutTitle}</p>
         </footer>
       </section>
-    </main>
+    </div>
   );
 }

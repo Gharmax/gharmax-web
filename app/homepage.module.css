@@ -10,7 +10,7 @@
   min-height: 100vh;
   background: var(--paper);
   color: var(--ink);
-  font-family: "DM Sans", "Noto Sans Arabic", sans-serif;
+  font-family: "DM Sans", var(--font-almarai), "Almarai", sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -29,7 +29,7 @@
 
 .site h2,
 .site h3 {
-  font-family: "Manrope", "Noto Sans Arabic", sans-serif;
+  font-family: "Manrope", var(--font-almarai), "Almarai", sans-serif;
 }
 
 .visuallyHidden {
@@ -63,6 +63,7 @@
   border-radius: 2px;
   background: transparent;
   transform: translate(-50%, -50%);
+  transition: top 120ms ease-out, width 120ms ease-out;
   will-change: top, width;
 }
 
