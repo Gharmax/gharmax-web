@@ -22,7 +22,6 @@ type PageCopy = {
   contactTitle: string;
   contactBody: string;
   contactLink: string;
-  slogan: string;
   rightsReserved: string;
   continueToAbout: string;
   homeHeading: string;
@@ -50,10 +49,9 @@ const copy: Record<Language, PageCopy> = {
     contactTitle: "Let’s make care move forward.",
     contactBody: "Have a partnership, question, or idea to discuss? We’d love to hear from you.",
     contactLink: "Get in touch",
-    slogan: "Care, connected.",
     rightsReserved: "All rights reserved.",
     continueToAbout: "Continue to About Gharmax",
-    homeHeading: "GHARMAX — Care, connected.",
+    homeHeading: "GHARMAX — Built around care.",
     languageLabel: "Choose language",
   },
   FR: {
@@ -72,7 +70,6 @@ const copy: Record<Language, PageCopy> = {
     contactTitle: "Faisons avancer les soins.",
     contactBody: "Un partenariat, une question ou une idée à partager ? Écrivez-nous.",
     contactLink: "Nous contacter",
-    slogan: "Le soin, mieux connecté.",
     rightsReserved: "Tous droits réservés.",
     continueToAbout: "Continuer vers À propos de Gharmax",
     homeHeading: "GHARMAX — Le soin, mieux connecté.",
@@ -94,7 +91,6 @@ const copy: Record<Language, PageCopy> = {
     contactTitle: "لنجعل الرعاية تتقدم.",
     contactBody: "لديك شراكة أو سؤال أو فكرة؟ يسعدنا أن نسمع منك.",
     contactLink: "ابدأ التواصل",
-    slogan: "رعاية مترابطة.",
     rightsReserved: "جميع الحقوق محفوظة.",
     continueToAbout: "تابع إلى نبذة عن قرماكس",
     homeHeading: "قرماكس — رعاية مترابطة.",
@@ -117,27 +113,12 @@ export default function HomepageContent() {
     const logo = document.querySelector<HTMLElement>(`.${styles.heroLink}`);
     if (!logo) return;
 
-    let frame = 0;
-    let progress = 0;
-    let target = 0;
-
     const updateTarget = () => {
-      target = Math.min(1, Math.max(0, window.scrollY / (window.innerHeight * 0.82)));
-      if (!frame) frame = window.requestAnimationFrame(animate);
-    };
-
-    const animate = () => {
-      progress += (target - progress) * 0.085;
-      if (Math.abs(target - progress) < 0.001) progress = target;
+      const progress = Math.min(1, Math.max(0, window.scrollY / 80));
       const startWidth = Math.min(window.innerWidth * 0.84, 1080);
       const endWidth = window.innerWidth <= 640 ? 142 : 164;
       logo.style.width = `${startWidth + (endWidth - startWidth) * progress}px`;
       logo.style.top = `${window.innerHeight / 2 + (38 - window.innerHeight / 2) * progress}px`;
-      if (progress !== target) {
-        frame = window.requestAnimationFrame(animate);
-      } else {
-        frame = 0;
-      }
     };
 
     updateTarget();
@@ -147,7 +128,6 @@ export default function HomepageContent() {
     return () => {
       window.removeEventListener("scroll", updateTarget);
       window.removeEventListener("resize", updateTarget);
-      window.cancelAnimationFrame(frame);
     };
   }, []);
 
@@ -213,6 +193,9 @@ export default function HomepageContent() {
             <p className={styles.sectionBody}>{t.contactBody}</p>
             <a className={styles.contactLink} href="mailto:info@gharmax.com?subject=Hello%20Gharmax">{t.contactLink}</a>
           </div>
+        </div>
+        <footer className={styles.footer}>
+          <p className={styles.copyright}>© 2026 GHARMAX — Built around care. {t.rightsReserved}</p>
           <div className={styles.languageSwitch} role="group" aria-label={t.languageLabel}>
             {(["EN", "FR", "AR"] as Language[]).map((item) => (
               <button key={item} type="button" aria-pressed={language === item} onClick={() => setLanguage(item)}>
@@ -220,10 +203,6 @@ export default function HomepageContent() {
               </button>
             ))}
           </div>
-        </div>
-        <footer className={styles.footer}>
-          <p className={styles.copyright}>© 2026 GHARMAX . All rights reserved.</p>
-          <p className={styles.footerSlogan}>Reliable Solutions, Built to Serve</p>
         </footer>
       </section>
     </main>

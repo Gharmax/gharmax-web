@@ -3,8 +3,8 @@ import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "GHARMAX — Care, connected",
-  description: "GHARMAX creates thoughtful healthcare coordination tools, including Carthage Care, to bring people and care teams closer."
+  title: "GHARMAX — Built around care",
+  description: "GHARMAX builds reliable custom applications and scalable software solutions for businesses and consumers."
 };
 
 export const viewport: Viewport = { themeColor: "#f6f7f6", width: "device-width", initialScale: 1 };
