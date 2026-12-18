@@ -29,11 +29,11 @@ interface PageCopy {
 const copy: Record<Language, PageCopy> = {
   EN: {
     aboutEyebrow: "About Gharmax",
-    aboutTitle: "Reliable solutions, Built to serve",
+    aboutTitle: "Reliable Solutions, Built to Serve.",
     aboutBody: [
       "At Gharmax, we build software that works as hard as the people who use it. As a technology company dedicated to developing custom applications and scalable software solutions, we bridge the gap between complex engineering and intuitive design. Whether we are architecting backend systems for growing enterprises or crafting seamless digital experiences for individual consumers, our goal remains the same: turning bold ideas into reliable, high-performing products.",
       "We operate across both the B2B and B2C landscapes because we believe great software should solve real problems at every level. For businesses, we deliver tailored platforms that streamline operations, automate workflows, and unlock new growth opportunities. For consumers, we create engaging, user-centric applications that simplify daily life and stand out in a crowded market. By working across both worlds, our team brings consumer-grade usability to enterprise tools and enterprise-grade reliability to everyday apps.",
-      "What sets Gharmax apart is our commitment to building reliable solutions that are built to last for the long term. We don’t just write code; we partner with our clients and listen to our users to ensure every solution is adaptable, secure, and ready to scale as technology evolves. Driven by curiosity and grounded in practical execution, Gharmax stands by a simple promise: reliable solutions, built to serve.",
+      "What sets Gharmax apart is our commitment to building reliable solutions that are built to last for the long term. We don’t just write code; we partner with our clients and listen to our users to ensure every solution is adaptable, secure, and ready to scale as technology evolves. Driven by curiosity and grounded in practical execution, Gharmax stands by a simple promise: Reliable Solutions, Built to Serve.",
     ],
     productsEyebrow: "Products & services",
     productsTitle: "Applications run by Gharmax.",
@@ -47,12 +47,12 @@ const copy: Record<Language, PageCopy> = {
     slogan: "Care, connected.",
     rightsReserved: "All rights reserved.",
     continueToAbout: "Continue to About Gharmax",
-    homeHeading: "GHARMAX — Care, connected.",
+    homeHeading: "GHARMAX — Reliable Solutions, Built to Serve.",
     languageLabel: "Choose language",
   },
   FR: {
     aboutEyebrow: "À propos de Gharmax",
-    aboutTitle: "Des solutions fiables, conçues pour servir",
+    aboutTitle: "Des solutions fiables, conçues pour servir.",
     aboutBody: [
       "Chez Gharmax, nous créons des logiciels qui travaillent aussi dur que celles et ceux qui les utilisent. En tant qu’entreprise technologique dédiée au développement d’applications sur mesure et de solutions logicielles évolutives, nous faisons le lien entre une ingénierie complexe et un design intuitif. Qu’il s’agisse de concevoir l’architecture back-end d’entreprises en croissance ou d’imaginer des expériences numériques fluides pour le grand public, notre objectif reste le même : transformer des idées ambitieuses en produits fiables et performants.",
       "Nous intervenons aussi bien sur le marché B2B que B2C parce que nous sommes convaincus qu’un grand logiciel doit résoudre de vrais problèmes à chaque niveau. Pour les entreprises, nous livrons des plateformes sur mesure qui fluidifient les opérations, automatisent les flux de travail et ouvrent de nouvelles perspectives de croissance. Pour les particuliers, nous concevons des applications engageantes et centrées sur l’humain qui simplifient le quotidien et se démarquent sur un marché concurrentiel. En évoluant dans ces deux univers, notre équipe apporte la simplicité d’usage grand public aux outils professionnels et la fiabilité professionnelle aux applications du quotidien.",
@@ -70,12 +70,12 @@ const copy: Record<Language, PageCopy> = {
     slogan: "Le soin, mieux connecté.",
     rightsReserved: "Tous droits réservés.",
     continueToAbout: "Continuer vers À propos de Gharmax",
-    homeHeading: "GHARMAX — Le soin, mieux connecté.",
+    homeHeading: "GHARMAX — Des solutions fiables, conçues pour servir.",
     languageLabel: "Choisir la langue",
   },
   AR: {
     aboutEyebrow: "عن قرماكس",
-    aboutTitle: "حلول موثوقة، بُنيت لخدمتك",
+    aboutTitle: "حلول موثوقة، بُنيت لخدمتك.",
     aboutBody: [
       "في قرماكس، نبني برمجيات تعمل بجدّية توازي جهد الأشخاص الذين يعتمدون عليها. وبصفتنا شركة تقنية متخصصة في تطوير التطبيقات المخصصة والحلول البرمجية القابلة للتوسع، نربط بين الهندسة المتقدمة والتصميم السلس والبديهي. وسواء كنا نصمّم الأنظمة الخلفية للشركات النامية أو نبتكر تجارب رقمية متكاملة للأفراد، يظل هدفنا واحداً: تحويل الأفكار الطموحة إلى منتجات موثوقة وعالية الأداء.",
       "نعمل في قطاعي الأعمال (B2B) والأفراد (B2C) لأننا نؤمن بأن البرمجيات المتميزة ينبغي أن تحل مشكلات حقيقية على كل المستويات. فبالنسبة للشركات، نقدّم منصات مصممة خصيصاً لتبسيط العمليات وأتمتة المهام وفتح آفاق جديدة للنمو. وبالنسبة للأفراد، نطوّر تطبيقات تفاعلية تركز على المستخدم لتسهيل الحياة اليومية والتميّز في سوق مزدحم. ومن خلال الجمع بين المجالين، يقدّم فريقنا سهولة الاستخدام التي يتوقعها الأفراد في أدوات الشركات، والموثوقية المؤسسية في التطبيقات اليومية.",
@@ -93,7 +93,7 @@ const copy: Record<Language, PageCopy> = {
     slogan: "رعاية مترابطة.",
     rightsReserved: "جميع الحقوق محفوظة.",
     continueToAbout: "الانتقال إلى نبذة عن قرماكس",
-    homeHeading: "قرماكس — رعاية مترابطة.",
+    homeHeading: "قرماكس — حلول موثوقة، بُنيت لخدمتك.",
     languageLabel: "اختر اللغة",
   },
 };
@@ -223,7 +223,7 @@ export default function HomepageContent() {
       <section id="contact" className={styles.contactSection} aria-label={t.contactLink}>
         <div className={styles.contactRow}>
           <div className={styles.contactContent}>
-            <a href="mailto:hello@gharmax.com" className={styles.contactLink}>
+            <a href="mailto:info@gharmax.com" className={styles.contactLink}>
               {t.contactLink}
             </a>
           </div>
