@@ -16,6 +16,8 @@ interface PageCopy {
   inDevelopment: string;
   carthageTitle: string;
   carthageBody: string;
+  rsdTitle: string;
+  rsdBody: string;
   nextProduct: string;
   nextProductBody: string;
   contactLink: string;
@@ -41,6 +43,8 @@ const copy: Record<Language, PageCopy> = {
     inDevelopment: "In development",
     carthageTitle: "Carthage Care",
     carthageBody: "Cross-border clinic and emergency coordination for patients and care teams.",
+    rsdTitle: "RSD",
+    rsdBody: "Rashid for Social Development — community programs, outreach, and public initiatives.",
     nextProduct: "Coming soon",
     nextProductBody: "More connected-care tools are on the way.",
     contactLink: "Get in touch",
@@ -64,6 +68,8 @@ const copy: Record<Language, PageCopy> = {
     inDevelopment: "En développement",
     carthageTitle: "Carthage Care",
     carthageBody: "Coordination transfrontalière des cliniques et des urgences pour les patients et les équipes de soins.",
+    rsdTitle: "RSD",
+    rsdBody: "Rashid for Social Development — programmes communautaires, sensibilisation et initiatives publiques.",
     nextProduct: "Bientôt disponible",
     nextProductBody: "D’autres outils de soins connectés arrivent prochainement.",
     contactLink: "Nous contacter",
@@ -87,6 +93,8 @@ const copy: Record<Language, PageCopy> = {
     inDevelopment: "قيد التطوير",
     carthageTitle: "Carthage Care",
     carthageBody: "تنسيق العيادات والطوارئ عبر الحدود للمرضى وفرق الرعاية.",
+    rsdTitle: "RSD",
+    rsdBody: "مؤسسة راشد للتنمية الاجتماعية — برامج مجتمعية ومبادرات عامة.",
     nextProduct: "قريباً",
     nextProductBody: "المزيد من أدوات الرعاية المترابطة في الطريق.",
     contactLink: "تواصل معنا",
@@ -208,7 +216,25 @@ export default function HomepageContent() {
             </div>
           </a>
 
-          {[1, 2, 3, 4].map((slot) => (
+          <a
+            href="https://www.rsd.org.ly/"
+            target="_blank"
+            rel="noreferrer"
+            className={`${styles.productCard} ${styles.featuredCard}`}
+          >
+            <span className={styles.cardStatus}>{t.featured}</span>
+            <img
+              src="/images/rsd-logo.png"
+              alt={t.rsdTitle}
+              className={styles.carthageLogo}
+            />
+            <div className={styles.cardCopy}>
+              <h3>{t.rsdTitle}</h3>
+              <p>{t.rsdBody}</p>
+            </div>
+          </a>
+
+          {[1, 2, 3].map((slot) => (
             <div key={slot} className={styles.productCard}>
               <span className={styles.cardStatus}>{t.inDevelopment}</span>
               <div className={styles.futureCopy}>
