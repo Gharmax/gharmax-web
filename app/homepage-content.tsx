@@ -41,7 +41,7 @@ const copy: Record<Language, PageCopy> = {
     productsTitle: "Applications run by Gharmax.",
     featured: "Available",
     inDevelopment: "In development",
-    carthageTitle: "Carthage Care",
+    carthageTitle: "Wiqa",
     carthageBody: "Cross-border clinic and emergency coordination for patients and care teams.",
     rsdTitle: "RSD",
     rsdBody: "Rashid for Social Development — community programs, outreach, and public initiatives.",
@@ -66,7 +66,7 @@ const copy: Record<Language, PageCopy> = {
     productsTitle: "Applications gérées par Gharmax.",
     featured: "Disponible",
     inDevelopment: "En développement",
-    carthageTitle: "Carthage Care",
+    carthageTitle: "Wiqa",
     carthageBody: "Coordination transfrontalière des cliniques et des urgences pour les patients et les équipes de soins.",
     rsdTitle: "RSD",
     rsdBody: "Rashid for Social Development — programmes communautaires, sensibilisation et initiatives publiques.",
@@ -91,7 +91,7 @@ const copy: Record<Language, PageCopy> = {
     productsTitle: "تطبيقات تديرها قرماكس.",
     featured: "متاح",
     inDevelopment: "قيد التطوير",
-    carthageTitle: "Carthage Care",
+    carthageTitle: "Wiqa",
     carthageBody: "تنسيق العيادات والطوارئ عبر الحدود للمرضى وفرق الرعاية.",
     rsdTitle: "RSD",
     rsdBody: "مؤسسة راشد للتنمية الاجتماعية — برامج مجتمعية ومبادرات عامة.",
@@ -206,7 +206,7 @@ export default function HomepageContent() {
           >
             <span className={styles.cardStatus}>{t.featured}</span>
             <img
-              src="/images/carthage-care-logo.svg"
+              src="/images/Wiqa-logo.svg"
               alt={t.carthageTitle}
               className={styles.carthageLogo}
             />
