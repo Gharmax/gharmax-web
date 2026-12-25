@@ -45,8 +45,8 @@
 }
 
 .hero {
-  min-height: 85vh;
-  min-height: 85svh;
+  min-height: 100vh;
+  min-height: 100svh;
   display: grid;
   place-items: center;
   padding: 2rem var(--gutter);
@@ -83,7 +83,7 @@
   display: grid;
   align-items: center;
   scroll-margin-top: 104px;
-  padding: clamp(3.5rem, 6vh, 5rem) var(--gutter) clamp(2rem, 3.5vh, 3rem);
+  padding: clamp(9rem, 18vh, 14rem) var(--gutter) clamp(2rem, 3.5vh, 3rem);
 }
 
 .sectionContent {
@@ -349,6 +349,11 @@
     height: 72px;
   }
 
+  .hero {
+    min-height: 100vh;
+    min-height: 100svh;
+  }
+
   .heroLink {
     width: var(--logo-width, 88vw);
   }
@@ -370,7 +375,7 @@
   }
 
   .aboutSection {
-    padding: 3.5rem var(--gutter) 1.5rem;
+    padding: 8.5rem var(--gutter) 1.5rem;
   }
 
   .productsSection {
