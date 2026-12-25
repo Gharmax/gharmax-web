@@ -167,6 +167,7 @@
 }
 
 .productCard {
+  isolation: isolate;
   min-width: 0;
   min-height: 320px;
   display: flex;
@@ -176,6 +177,7 @@
   gap: 1.25rem;
   padding: clamp(1rem, 1.5vw, 1.5rem);
   border: 1px solid var(--line);
+  background: var(--paper);
   color: var(--ink);
   text-align: center;
   text-decoration: none;
@@ -214,6 +216,7 @@
   align-self: stretch;
   object-fit: contain;
   mix-blend-mode: multiply;
+  transform: translateZ(0);
 }
 
 .cardCopy,

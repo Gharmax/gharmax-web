@@ -233,7 +233,7 @@ export default function HomepageContent() {
           >
             <span className={styles.cardStatus}>{t.featured}</span>
             <img
-              src="/images/rsd-logo.png"
+              src="/images/rsd-logo.svg"
               alt={t.rsdTitle}
               className={styles.carthageLogo}
             />
