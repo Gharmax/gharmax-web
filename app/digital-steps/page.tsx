@@ -8,131 +8,219 @@ type Language = "EN" | "FR" | "AR";
 const FACEBOOK_URL =
   "https://www.facebook.com/profile.php?id=61597845338061&rdid=c9aG3l92SZ2kg4VG&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1FJt7J1o5p%2F%3Futm_source%3Dig%26utm_medium%3Dsocial%26utm_content%3Dlink_in_bio";
 const INSTAGRAM_URL = "https://www.instagram.com/digita1steps/";
+const WHATSAPP_URL = "https://wa.me/218942676049";
+const LINKEDIN_URL = FACEBOOK_URL;
+const YOUTUBE_URL = FACEBOOK_URL;
+const TIKTOK_URL = FACEBOOK_URL;
 
-interface Pillar {
-  code: string;
+interface ServiceItem {
+  icon: string;
   title: string;
   detail: string;
 }
 
 interface PageCopy {
   backToGharmax: string;
-  badge: string;
-  eyebrow: string;
-  title: string;
-  subtitle: string;
+  languageLabel: string;
+  heroTitle: string;
+  heroSubtitle: string;
+  aboutEyebrow: string;
+  aboutParagraphs: string[];
+  whyTitle: string;
+  whyBody: string;
+  servicesEyebrow: string;
+  servicesTitle: string;
+  services: ServiceItem[];
+  contactHeading: string;
+  emailLabel: string;
   instagramLabel: string;
   facebookLabel: string;
-  briefLabel: string;
-  stepPrefix: string;
-  languageLabel: string;
+  whatsappLabel: string;
+  linkedinLabel: string;
+  youtubeLabel: string;
+  tiktokLabel: string;
   mailSubject: string;
-  pillars: Pillar[];
+  copyright: string;
+  hostedBy: string;
 }
 
 const copy: Record<Language, PageCopy> = {
   EN: {
     backToGharmax: "← Back to Gharmax",
-    badge: "Digital Media Unit · Active Build",
-    eyebrow: "Gharmax / Digital Steps",
-    title: "Digital Steps",
-    subtitle:
-      "Futuristic digital media systems, social channel orchestration, and high-clarity storytelling engineered under Gharmax.",
-    instagramLabel: "Instagram · @digita1steps",
-    facebookLabel: "Facebook Page",
-    briefLabel: "Launch Brief",
-    stepPrefix: "STEP",
     languageLabel: "Choose language",
-    mailSubject: "Digital Steps Inquiry",
-    pillars: [
+    heroTitle: "Digital Steps",
+    heroSubtitle:
+      "Digital Steps provides integrated digital media solutions: content, social media, visibility, websites, and campaigns.",
+    aboutEyebrow: "About Digital Steps",
+    aboutParagraphs: [
+      "Welcome to the official page of Digital Steps | خطوات رقمية!",
+      "We support businesses, projects, and institutions in building and strengthening their digital media presence and reaching their target audience professionally, through clear, practical steps focused on sustainable growth and full transparency.",
+    ],
+    whyTitle: "Why Digital Steps?",
+    whyBody:
+      "We operate strictly through delegated access, meaning you retain full ownership of your accounts, primary numbers, and recovery credentials at every stage.",
+    servicesEyebrow: "What Digital Steps Does",
+    servicesTitle: "Our core services.",
+    services: [
       {
-        code: "01",
-        title: "Social Architecture",
+        icon: "📍",
+        title: "Quick Map & WhatsApp Connection",
         detail:
-          "Cross-platform identity systems, profile alignment, and narrative cadence across Instagram, Facebook, and owned web surfaces.",
+          "Setting up your business pin on Google Maps with a direct WhatsApp contact link.",
       },
       {
-        code: "02",
-        title: "Media Production",
+        icon: "🔍",
+        title: "Local Visibility",
         detail:
-          "Short-form vertical cuts, motion-ready visual kits, and aspect-safe assets engineered for feeds, reels, and link previews.",
+          "Comprehensive optimization of your digital business profile to help nearby customers find and trust you.",
       },
       {
-        code: "03",
-        title: "Signal & Distribution",
+        icon: "📱",
+        title: "Monthly Care",
         detail:
-          "Coordinated launch sequencing, audience feedback loops, and structured publishing pipelines built to scale.",
+          "Content creation and management, ongoing profile updates, photos, and active presence maintenance.",
+      },
+      {
+        icon: "🌐",
+        title: "Mini-Website",
+        detail:
+          "A clean, responsive digital storefront to showcase your services and receive inquiries.",
       },
     ],
+    contactHeading: "Contact and Follow us",
+    emailLabel: "Send email",
+    instagramLabel: "Instagram",
+    facebookLabel: "Facebook",
+    whatsappLabel: "WhatsApp",
+    linkedinLabel: "LinkedIn",
+    youtubeLabel: "YouTube",
+    tiktokLabel: "TikTok",
+    mailSubject: "Digital Steps Inquiry",
+    copyright: "© 2026 Digital Steps. All rights reserved.",
+    hostedBy: "Hosted & operated by",
   },
   FR: {
     backToGharmax: "← Retour à Gharmax",
-    badge: "Pôle Médias Numériques · En cours",
-    eyebrow: "Gharmax / Digital Steps",
-    title: "Digital Steps",
-    subtitle:
-      "Systèmes médias numériques futuristes, orchestration des canaux sociaux et narration haute clarté conçus chez Gharmax.",
-    instagramLabel: "Instagram · @digita1steps",
-    facebookLabel: "Page Facebook",
-    briefLabel: "Brief de lancement",
-    stepPrefix: "ÉTAPE",
     languageLabel: "Choisir la langue",
-    mailSubject: "Demande Digital Steps",
-    pillars: [
+    heroTitle: "Digital Steps",
+    heroSubtitle:
+      "Solutions médias numériques intégrées : contenu, réseaux sociaux, visibilité, sites web et campagnes.",
+    aboutEyebrow: "À propos de Digital Steps",
+    aboutParagraphs: [
+      "Bienvenue sur la page officielle de Digital Steps | خطوات رقمية !",
+      "Nous accompagnons les entreprises, projets et institutions pour bâtir et renforcer leur présence dans les médias numériques et atteindre leur public cible avec professionnalisme, grâce à des étapes claires axées sur la croissance durable et la transparence totale.",
+    ],
+    whyTitle: "Pourquoi Digital Steps ?",
+    whyBody:
+      "Nous travaillons strictement par accès délégué : vous conservez l’entière propriété de vos comptes, numéros principaux et accès de récupération à chaque étape.",
+    servicesEyebrow: "Ce que fait Digital Steps",
+    servicesTitle: "Nos services essentiels.",
+    services: [
       {
-        code: "01",
-        title: "Architecture sociale",
+        icon: "📍",
+        title: "Carte rapide & lien WhatsApp",
         detail:
-          "Systèmes d’identité multiplateformes, alignement des profils et rythme éditorial sur Instagram, Facebook et le web.",
+          "Création et positionnement de votre fiche sur Google Maps avec un lien de contact WhatsApp direct.",
       },
       {
-        code: "02",
-        title: "Production média",
+        icon: "🔍",
+        title: "Visibilité locale",
         detail:
-          "Formats courts verticaux, kits visuels prêts pour le mouvement et visuels calibrés pour les flux, reels et aperçus.",
+          "Optimisation complète de votre profil numérique pour aider les clients proches à vous trouver et vous faire confiance.",
       },
       {
-        code: "03",
-        title: "Diffusion et signal",
+        icon: "📱",
+        title: "Suivi mensuel",
         detail:
-          "Séquençage de lancement coordonné, boucles de retour d’audience et pipelines de publication évolutifs.",
+          "Création et gestion de contenu, mises à jour régulières du profil, photos et maintien d’une présence active.",
+      },
+      {
+        icon: "🌐",
+        title: "Mini-site web",
+        detail:
+          "Une vitrine numérique épurée et réactive pour présenter vos services et recevoir les demandes.",
       },
     ],
+    contactHeading: "Contact et réseaux sociaux",
+    emailLabel: "Envoyer un e-mail",
+    instagramLabel: "Instagram",
+    facebookLabel: "Facebook",
+    whatsappLabel: "WhatsApp",
+    linkedinLabel: "LinkedIn",
+    youtubeLabel: "YouTube",
+    tiktokLabel: "TikTok",
+    mailSubject: "Demande Digital Steps",
+    copyright: "© 2026 Digital Steps. Tous droits réservés.",
+    hostedBy: "Hébergé et géré par",
   },
   AR: {
     backToGharmax: "العودة إلى قرماكس →",
-    badge: "وحدة الإعلام الرقمي · قيد البناء",
-    eyebrow: "قرماكس / Digital Steps",
-    title: "Digital Steps",
-    subtitle:
-      "أنظمة إعلام رقمي مستقبلية، وتنسيق القنوات الاجتماعية، وسرد بصري عالي الوضوح تحت مظلة قرماكس.",
-    instagramLabel: "إنستغرام · @digita1steps",
-    facebookLabel: "صفحة فيسبوك",
-    briefLabel: "ملف الإطلاق",
-    stepPrefix: "الخطوة",
     languageLabel: "اختر اللغة",
-    mailSubject: "استفسار حول Digital Steps",
-    pillars: [
+    heroTitle: "خطوات رقمية",
+    heroSubtitle:
+      "نقدّم في خطوات رقمية حلولاً رقمية متكاملة: محتوى، تواصل اجتماعي، ظهور محلي، مواقع، وحملات.",
+    aboutEyebrow: "عن خطوات رقمية",
+    aboutParagraphs: [
+      "مرحباً بكم في الصفحة الرسمية لـ خطوات رقمية!",
+      "ندعم الشركات والمشاريع والمؤسسات لبناء وتقوية حضورها في الإعلام الرقمي والوصول إلى جمهورها المستهدف باحترافية، عبر خطوات عملية واضحة تركز على النمو المستدام والشفافية الكاملة.",
+    ],
+    whyTitle: "لماذا خطوات رقمية؟",
+    whyBody:
+      "نعمل وفق مبدأ الوصول المفوّض؛ حيث يحتفظ العميل بالملكية الكاملة لحساباته وأرقامه وصلاحيات الاسترداد في جميع المراحل.",
+    servicesEyebrow: "ماذا تقدّم خطوات رقمية",
+    servicesTitle: "خدماتنا الأساسية.",
+    services: [
       {
-        code: "01",
-        title: "البنية الاجتماعية",
+        icon: "📍",
+        title: "الخريطة السريعة وربط الواتساب (Quick Map)",
         detail:
-          "أنظمة هوية عابرة للمنصات، وتوحيد الملفات التعريفية، وإيقاع محتوى متناسق عبر إنستغرام وفيسبوك والموقع.",
+          "إعداد وتثبيت موقع نشاطك على خرائط قوقل مع رابط تواصل مباشر.",
       },
       {
-        code: "02",
-        title: "الإنتاج الإعلامي",
+        icon: "🔍",
+        title: "الظهور المحلي (Local Visibility)",
         detail:
-          "مقاطع رأسية قصيرة، وحزم بصرية جاهزة للحركة، وأصول متوافقة مع الأبعاد للخلاصات والريلز ومعاينات الروابط.",
+          "تحسين شامل لملف نشاطك الرقمي لتسهيل وصول الزبائن إليك وبناء الثقة.",
       },
       {
-        code: "03",
-        title: "النشر والانتشار",
+        icon: "📱",
+        title: "المتابعة الشهرية (Monthly Care)",
         detail:
-          "جدولة إطلاق منسقة، وحلقات تغذية راجعة للجمهور، ومسارات نشر منظمة قابلة للتوسع.",
+          "إدارة وصناعة المحتوى، تحديث البيانات والصور، والحفاظ على نشاط حساباتك.",
+      },
+      {
+        icon: "🌐",
+        title: "الموقع المصغّر (Mini-Website)",
+        detail:
+          "واجهة رقمية احترافية ومتجاوبة لعرض خدماتك واستقبال الطلبات.",
       },
     ],
+    contactHeading: "تواصل وتابعنا",
+    emailLabel: "إرسال بريد إلكتروني",
+    instagramLabel: "إنستغرام",
+    facebookLabel: "فيسبوك",
+    whatsappLabel: "واتساب",
+    linkedinLabel: "لينكدإن",
+    youtubeLabel: "يوتيوب",
+    tiktokLabel: "تيك توك",
+    mailSubject: "استفسار حول خطوات رقمية",
+    copyright: "© 2026 خطوات رقمية. جميع الحقوق محفوظة.",
+    hostedBy: "مستضاف ومُدار بواسطة",
   },
+};
+
+const socialButtonStyle = {
+  width: 52,
+  height: 46,
+  borderRadius: 12,
+  border: "1px solid rgba(133, 206, 224, 0.25)",
+  background: "#f6f7f6",
+  color: "#0b1d2e",
+  display: "inline-flex",
+  alignItems: "center",
+  justifyContent: "center",
+  textDecoration: "none",
+  flexShrink: 0,
 };
 
 export default function DigitalStepsPage() {
@@ -144,287 +232,294 @@ export default function DigitalStepsPage() {
     document.documentElement.dir = language === "AR" ? "rtl" : "ltr";
   }, [language]);
 
+  const mailHref = `mailto:info@gharmax.com?subject=${encodeURIComponent(
+    t.mailSubject
+  )}`;
+
   return (
     <main
       style={{
         minHeight: "100vh",
         background:
-          "radial-gradient(circle at 85% 10%, rgba(18, 168, 196, 0.16), transparent 42%), linear-gradient(180deg, #07131f 0%, #0b1d2e 55%, #07131f 100%)",
+          "radial-gradient(circle at 85% 8%, rgba(18, 168, 196, 0.18), transparent 40%), linear-gradient(180deg, #07131f 0%, #0b1d2e 55%, #07131f 100%)",
         color: "#eef6fa",
-        padding: "clamp(2rem, 5vw, 4.5rem) clamp(1.25rem, 4vw, 3.5rem)",
+        padding: "clamp(1.5rem, 4vw, 3rem) clamp(1.25rem, 4vw, 3.5rem)",
       }}
     >
       <div style={{ maxWidth: 1120, margin: "0 auto" }}>
-        <div
+        {/* Clean header: logo + back link + language switcher only */}
+        <header
           style={{
             display: "flex",
             flexWrap: "wrap",
             alignItems: "center",
             justifyContent: "space-between",
             gap: 16,
+            paddingBottom: 24,
+            borderBottom: "1px solid rgba(133, 206, 224, 0.18)",
           }}
         >
-          <Link
-            href="/#products"
-            style={{
-              display: "inline-flex",
-              alignItems: "center",
-              gap: 8,
-              color: "#5ce1e6",
-              fontSize: 14,
-              fontWeight: 600,
-              letterSpacing: "0.04em",
-              textDecoration: "none",
-            }}
-          >
-            {t.backToGharmax}
-          </Link>
-
-          <div
-            style={{
-              display: "flex",
-              flexWrap: "wrap",
-              alignItems: "center",
-              gap: 12,
-            }}
-          >
-            <span
+          <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
+            <div
               style={{
-                padding: "6px 12px",
-                border: "1px solid rgba(92, 225, 230, 0.35)",
-                borderRadius: 999,
-                background: "rgba(18, 109, 139, 0.2)",
-                color: "#9beff2",
-                fontSize: 12,
-                fontWeight: 600,
-                letterSpacing: "0.14em",
-                textTransform: "uppercase",
+                width: 56,
+                height: 56,
+                borderRadius: 12,
+                background: "#f6f7f6",
+                border: "1px solid rgba(92, 225, 230, 0.45)",
+                display: "grid",
+                placeItems: "center",
+                padding: 6,
+                boxShadow: "0 0 24px rgba(92, 225, 230, 0.22)",
+                flexShrink: 0,
               }}
             >
-              {t.badge}
-            </span>
+              <img
+                src="/images/digital-steps-logo.svg"
+                alt={t.heroTitle}
+                style={{
+                  width: "100%",
+                  height: "100%",
+                  objectFit: "contain",
+                  display: "block",
+                }}
+              />
+            </div>
 
-            <div
-              role="group"
-              aria-label={t.languageLabel}
-              style={{ display: "flex", alignItems: "center", gap: 6 }}
-            >
-              {(["EN", "FR", "AR"] as const).map((lang) => {
-                const active = language === lang;
-                return (
-                  <button
-                    key={lang}
-                    type="button"
-                    aria-pressed={active}
-                    onClick={() => setLanguage(lang)}
-                    style={{
-                      minWidth: 42,
-                      minHeight: 36,
-                      padding: "0 10px",
-                      border: active
-                        ? "1px solid #5ce1e6"
-                        : "1px solid rgba(133, 206, 224, 0.25)",
-                      background: active
-                        ? "rgba(92, 225, 230, 0.16)"
-                        : "transparent",
-                      color: active ? "#eef6fa" : "#9bc0d3",
-                      cursor: "pointer",
-                      fontSize: 13,
-                      fontWeight: 600,
-                    }}
-                  >
-                    {lang}
-                  </button>
-                );
-              })}
+            <div>
+              <Link
+                href="/#products"
+                style={{
+                  display: "inline-flex",
+                  alignItems: "center",
+                  color: "#5ce1e6",
+                  fontSize: 13,
+                  fontWeight: 600,
+                  letterSpacing: "0.04em",
+                  textDecoration: "none",
+                }}
+              >
+                {t.backToGharmax}
+              </Link>
+              <div
+                style={{
+                  fontSize: 19,
+                  fontWeight: 700,
+                  letterSpacing: "-0.02em",
+                  color: "#eef6fa",
+                }}
+              >
+                {t.heroTitle}
+              </div>
             </div>
           </div>
-        </div>
 
+          <div
+            role="group"
+            aria-label={t.languageLabel}
+            style={{ display: "flex", alignItems: "center", gap: 6 }}
+          >
+            {(["EN", "FR", "AR"] as const).map((lang) => {
+              const active = language === lang;
+              return (
+                <button
+                  key={lang}
+                  type="button"
+                  aria-pressed={active}
+                  onClick={() => setLanguage(lang)}
+                  style={{
+                    minWidth: 42,
+                    minHeight: 36,
+                    padding: "0 10px",
+                    border: active
+                      ? "1px solid #5ce1e6"
+                      : "1px solid rgba(133, 206, 224, 0.25)",
+                    background: active
+                      ? "rgba(92, 225, 230, 0.16)"
+                      : "transparent",
+                    color: active ? "#eef6fa" : "#9bc0d3",
+                    cursor: "pointer",
+                    fontSize: 13,
+                    fontWeight: 600,
+                  }}
+                >
+                  {lang}
+                </button>
+              );
+            })}
+          </div>
+        </header>
+
+        {/* 1. About Digital Steps */}
         <section
+          aria-labelledby="about-digital-steps"
           style={{
             marginTop: 28,
-            padding: "clamp(1.75rem, 4vw, 3.25rem)",
+            padding: "clamp(1.75rem, 4vw, 3rem)",
             border: "1px solid rgba(133, 206, 224, 0.22)",
             background: "rgba(9, 24, 38, 0.78)",
             backdropFilter: "blur(12px)",
             boxShadow: "0 24px 80px rgba(0, 0, 0, 0.35)",
           }}
         >
-          <div
+          <p
             style={{
-              display: "grid",
-              gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))",
-              gap: 32,
-              alignItems: "center",
+              margin: "0 0 10px",
+              color: "#5ce1e6",
+              fontSize: 13,
+              fontWeight: 600,
+              letterSpacing: "0.16em",
+              textTransform: "uppercase",
             }}
           >
-            <div>
-              <p
-                style={{
-                  margin: "0 0 12px",
-                  color: "#5ce1e6",
-                  fontSize: 13,
-                  fontWeight: 600,
-                  letterSpacing: "0.18em",
-                  textTransform: "uppercase",
-                }}
-              >
-                {t.eyebrow}
+            {t.aboutEyebrow}
+          </p>
+
+          <h1
+            id="about-digital-steps"
+            style={{
+              margin: 0,
+              fontSize: "clamp(2rem, 4.5vw, 3.25rem)",
+              fontWeight: 600,
+              letterSpacing: "-0.03em",
+              lineHeight: 1.1,
+            }}
+          >
+            {t.heroTitle}
+          </h1>
+
+          <p
+            style={{
+              margin: "14px 0 0",
+              maxWidth: "65ch",
+              color: "#cbe2ee",
+              fontSize: "1.12rem",
+              fontWeight: 500,
+              lineHeight: 1.6,
+            }}
+          >
+            {t.heroSubtitle}
+          </p>
+
+          <div
+            style={{
+              marginTop: 22,
+              paddingTop: 22,
+              borderTop: "1px solid rgba(133, 206, 224, 0.14)",
+              display: "grid",
+              gap: 12,
+              maxWidth: "68ch",
+              color: "#b7cedb",
+              fontSize: "1.02rem",
+              lineHeight: 1.7,
+            }}
+          >
+            {t.aboutParagraphs.map((paragraph, index) => (
+              <p key={index} style={{ margin: 0 }}>
+                {paragraph}
               </p>
-
-              <h1
-                style={{
-                  margin: 0,
-                  fontSize: "clamp(2.25rem, 5vw, 3.75rem)",
-                  fontWeight: 600,
-                  letterSpacing: "-0.035em",
-                  lineHeight: 1.05,
-                }}
-              >
-                {t.title}
-              </h1>
-
-              <p
-                style={{
-                  margin: "18px 0 0",
-                  maxWidth: "56ch",
-                  color: "#b7cedb",
-                  fontSize: "1.08rem",
-                  lineHeight: 1.7,
-                }}
-              >
-                {t.subtitle}
-              </p>
-
-              <div
-                style={{
-                  marginTop: 28,
-                  display: "flex",
-                  flexWrap: "wrap",
-                  gap: 12,
-                }}
-              >
-                <a
-                  href={INSTAGRAM_URL}
-                  target="_blank"
-                  rel="noreferrer"
-                  style={{
-                    display: "inline-flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                    minHeight: 46,
-                    padding: "0.7rem 1.35rem",
-                    border: "1px solid #5ce1e6",
-                    background: "rgba(92, 225, 230, 0.12)",
-                    color: "#eef6fa",
-                    fontSize: 14,
-                    fontWeight: 600,
-                    textDecoration: "none",
-                  }}
-                >
-                  {t.instagramLabel}
-                </a>
-
-                <a
-                  href={FACEBOOK_URL}
-                  target="_blank"
-                  rel="noreferrer"
-                  style={{
-                    display: "inline-flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                    minHeight: 46,
-                    padding: "0.7rem 1.35rem",
-                    border: "1px solid rgba(133, 206, 224, 0.35)",
-                    color: "#cbe2ee",
-                    fontSize: 14,
-                    fontWeight: 600,
-                    textDecoration: "none",
-                  }}
-                >
-                  {t.facebookLabel}
-                </a>
-
-                <a
-                  href={`mailto:info@gharmax.com?subject=${encodeURIComponent(
-                    t.mailSubject
-                  )}`}
-                  style={{
-                    display: "inline-flex",
-                    alignItems: "center",
-                    justifyContent: "center",
-                    minHeight: 46,
-                    padding: "0.7rem 1.35rem",
-                    border: "1px solid rgba(133, 206, 224, 0.22)",
-                    color: "#9bc0d3",
-                    fontSize: 14,
-                    fontWeight: 600,
-                    textDecoration: "none",
-                  }}
-                >
-                  {t.briefLabel}
-                </a>
-              </div>
-            </div>
-
-            <div
-              style={{
-                display: "grid",
-                placeItems: "center",
-                padding: 28,
-                border: "1px solid rgba(92, 225, 230, 0.25)",
-                background: "#f6f7f6",
-              }}
-            >
-              <img
-                src="/images/digital-steps-logo.svg"
-                alt="Digital Steps"
-                style={{
-                  width: "min(100%, 240px)",
-                  height: "auto",
-                  display: "block",
-                }}
-              />
-            </div>
+            ))}
           </div>
 
           <div
             style={{
-              marginTop: 36,
+              marginTop: 24,
+              padding: "18px 20px",
+              border: "1px solid rgba(92, 225, 230, 0.3)",
+              background: "rgba(18, 109, 139, 0.14)",
+            }}
+          >
+            <h2
+              style={{
+                margin: "0 0 6px",
+                fontSize: "1rem",
+                fontWeight: 600,
+                color: "#5ce1e6",
+              }}
+            >
+              {t.whyTitle}
+            </h2>
+            <p
+              style={{
+                margin: 0,
+                color: "#dbecf4",
+                fontSize: "0.96rem",
+                lineHeight: 1.6,
+              }}
+            >
+              {t.whyBody}
+            </p>
+          </div>
+        </section>
+
+        {/* 2. What Digital Steps Does */}
+        <section
+          aria-labelledby="services-title"
+          style={{
+            marginTop: 28,
+            padding: "clamp(1.75rem, 4vw, 3rem)",
+            border: "1px solid rgba(133, 206, 224, 0.22)",
+            background: "rgba(9, 24, 38, 0.72)",
+          }}
+        >
+          <p
+            style={{
+              margin: "0 0 10px",
+              color: "#5ce1e6",
+              fontSize: 13,
+              fontWeight: 600,
+              letterSpacing: "0.16em",
+              textTransform: "uppercase",
+            }}
+          >
+            {t.servicesEyebrow}
+          </p>
+
+          <h2
+            id="services-title"
+            style={{
+              margin: 0,
+              fontSize: "clamp(1.6rem, 3vw, 2.25rem)",
+              fontWeight: 600,
+              letterSpacing: "-0.025em",
+            }}
+          >
+            {t.servicesTitle}
+          </h2>
+
+          <div
+            style={{
+              marginTop: 24,
               display: "grid",
-              gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))",
+              gridTemplateColumns: "repeat(auto-fit, minmax(230px, 1fr))",
               gap: 16,
             }}
           >
-            {t.pillars.map((pillar) => (
+            {t.services.map((service) => (
               <article
-                key={pillar.code}
+                key={service.title}
                 style={{
                   padding: 22,
                   border: "1px solid rgba(133, 206, 224, 0.18)",
-                  background: "rgba(6, 17, 28, 0.72)",
+                  background: "rgba(6, 17, 28, 0.75)",
                 }}
               >
                 <div
-                  style={{
-                    color: "#5ce1e6",
-                    fontSize: 12,
-                    fontWeight: 700,
-                    letterSpacing: "0.18em",
-                  }}
+                  aria-hidden="true"
+                  style={{ fontSize: 22, marginBottom: 10 }}
                 >
-                  {t.stepPrefix} {pillar.code}
+                  {service.icon}
                 </div>
-                <h2
+                <h3
                   style={{
-                    margin: "10px 0 8px",
-                    fontSize: "1.15rem",
+                    margin: "0 0 8px",
+                    fontSize: "1.08rem",
                     fontWeight: 600,
+                    color: "#eef6fa",
                   }}
                 >
-                  {pillar.title}
-                </h2>
+                  {service.title}
+                </h3>
                 <p
                   style={{
                     margin: 0,
@@ -433,12 +528,204 @@ export default function DigitalStepsPage() {
                     lineHeight: 1.6,
                   }}
                 >
-                  {pillar.detail}
+                  {service.detail}
                 </p>
               </article>
             ))}
           </div>
         </section>
+
+        {/* 3. Centered Contact and Follow us bar */}
+        <section
+          aria-labelledby="contact-title"
+          style={{
+            marginTop: 28,
+            padding: "clamp(1.75rem, 4vw, 2.75rem)",
+            border: "1px solid rgba(133, 206, 224, 0.22)",
+            background: "rgba(9, 24, 38, 0.78)",
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center",
+            textAlign: "center",
+          }}
+        >
+          <h2
+            id="contact-title"
+            style={{
+              margin: 0,
+              fontSize: "clamp(1.5rem, 2.8vw, 2rem)",
+              fontWeight: 700,
+              color: "#eef6fa",
+            }}
+          >
+            {t.contactHeading}
+          </h2>
+
+          <div
+            style={{
+              marginTop: 20,
+              display: "flex",
+              flexWrap: "wrap",
+              alignItems: "center",
+              justifyContent: "center",
+              gap: 10,
+            }}
+          >
+            <a
+              href={mailHref}
+              aria-label={t.emailLabel}
+              title={t.emailLabel}
+              style={{
+                width: 64,
+                height: 46,
+                borderRadius: 12,
+                border: "1px solid #5ce1e6",
+                background: "linear-gradient(135deg, #126d8b 0%, #1d5fd6 100%)",
+                color: "#ffffff",
+                display: "inline-flex",
+                alignItems: "center",
+                justifyContent: "center",
+                textDecoration: "none",
+                flexShrink: 0,
+              }}
+            >
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <rect width="20" height="16" x="2" y="4" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+            </a>
+
+            <a
+              href={FACEBOOK_URL}
+              target="_blank"
+              rel="noreferrer"
+              aria-label={t.facebookLabel}
+              title={t.facebookLabel}
+              style={socialButtonStyle}
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.6c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.3H7v3.2h2.7V22h3.8Z" />
+              </svg>
+            </a>
+
+            <a
+              href={INSTAGRAM_URL}
+              target="_blank"
+              rel="noreferrer"
+              aria-label={t.instagramLabel}
+              title={t.instagramLabel}
+              style={socialButtonStyle}
+            >
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                aria-hidden="true"
+              >
+                <rect width="18" height="18" x="3" y="3" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+              </svg>
+            </a>
+
+            <a
+              href={WHATSAPP_URL}
+              target="_blank"
+              rel="noreferrer"
+              aria-label={t.whatsappLabel}
+              title={t.whatsappLabel}
+              style={socialButtonStyle}
+            >
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.82 14.01c-.25.7-1.43 1.34-1.99 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.6-.37.8-.37h.57c.18 0 .43-.07.67.51.25.6.85 2.07.92 2.22.08.15.13.32.03.52-.1.2-.15.32-.3.5-.15.18-.31.4-.45.54-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.05 1.13 1.01 2.09 1.32 2.39 1.47.3.15.48.13.65-.08.18-.2.75-.87.95-1.17.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.5.22.57.34.08.12.08.7-.17 1.4Z" />
+              </svg>
+            </a>
+
+            <a
+              href={LINKEDIN_URL}
+              target="_blank"
+              rel="noreferrer"
+              aria-label={t.linkedinLabel}
+              title={t.linkedinLabel}
+              style={socialButtonStyle}
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M6.9 8.5H3.6V20h3.3V8.5ZM5.2 4a1.9 1.9 0 1 0 0 3.8A1.9 1.9 0 0 0 5.2 4ZM20.4 13.1c0-3.2-1.7-4.9-4.1-4.9-1.9 0-2.7 1-3.2 1.8V8.5H9.8c0 .9 0 11.5 0 11.5h3.3v-6.4c0-.3 0-.7.1-.9.3-.7.9-1.4 2-1.4 1.4 0 2 1.1 2 2.7V20h3.3v-6.9Z" />
+              </svg>
+            </a>
+
+            <a
+              href={YOUTUBE_URL}
+              target="_blank"
+              rel="noreferrer"
+              aria-label={t.youtubeLabel}
+              title={t.youtubeLabel}
+              style={socialButtonStyle}
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M21.6 7.2a2.9 2.9 0 0 0-2-2C17.8 4.7 12 4.7 12 4.7s-5.8 0-7.6.5a2.9 2.9 0 0 0-2 2A30 30 0 0 0 2 12a30 30 0 0 0 .4 4.8 2.9 2.9 0 0 0 2 2c1.8.5 7.6.5 7.6.5s5.8 0 7.6-.5a2.9 2.9 0 0 0 2-2A30 30 0 0 0 22 12a30 30 0 0 0-.4-4.8ZM10 15.1V8.9l5.4 3.1-5.4 3.1Z" />
+              </svg>
+            </a>
+
+            <a
+              href={TIKTOK_URL}
+              target="_blank"
+              rel="noreferrer"
+              aria-label={t.tiktokLabel}
+              title={t.tiktokLabel}
+              style={socialButtonStyle}
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19.6 6.8a4.8 4.8 0 0 1-3.1-1.1 4.8 4.8 0 0 1-1.5-3.2h-3.1v13.2a2.9 2.9 0 1 1-2-2.8V9.5a6 6 0 1 0 5.1 5.9V9.6a7.8 7.8 0 0 0 4.6 1.5V8a4.8 4.8 0 0 1-1.9-1.2Z" />
+              </svg>
+            </a>
+          </div>
+        </section>
+
+        {/* 4. Footer */}
+        <footer
+          style={{
+            marginTop: 32,
+            paddingTop: 24,
+            borderTop: "1px solid rgba(133, 206, 224, 0.18)",
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center",
+            gap: 6,
+            textAlign: "center",
+            color: "#9cb7c7",
+            fontSize: 14,
+            lineHeight: 1.6,
+          }}
+        >
+          <p style={{ margin: 0 }}>{t.copyright}</p>
+          <p style={{ margin: 0 }}>
+            {t.hostedBy}{" "}
+            <Link
+              href="/"
+              style={{
+                color: "#5ce1e6",
+                textDecoration: "none",
+                fontWeight: 600,
+              }}
+            >
+              Gharmax.com
+            </Link>
+          </p>
+        </footer>
       </div>
     </main>
   );
