@@ -13,7 +13,7 @@ const LINKEDIN_URL = FACEBOOK_URL;
 const YOUTUBE_URL = FACEBOOK_URL;
 const TIKTOK_URL = FACEBOOK_URL;
 
-const BANNER_IMAGE = "/images/digital-steps-banner.jpg";
+const BANNER_IMAGE = "/images/digital-steps-banner.jpeg";
 
 interface ServiceItem {
   image: string;
@@ -73,28 +73,28 @@ const copy: Record<Language, PageCopy> = {
     servicesTitle: "Our core services.",
     services: [
       {
-        image: "/images/service-quick-map.jpg",
+        image: "/images/service-quick-map.jpeg",
         imageAlt: "Quick Map — Digital Steps",
         title: "Quick Map & WhatsApp Connection",
         detail:
           "Setting up your business pin on Google Maps with a direct WhatsApp contact link.",
       },
       {
-        image: "/images/service-local-presence.jpg",
+        image: "/images/service-local-presence.jpeg",
         imageAlt: "Local Presence — Digital Steps",
         title: "Local Visibility",
         detail:
           "Comprehensive optimization of your digital business profile to help nearby customers find and trust you.",
       },
       {
-        image: "/images/service-monthly-care.jpg",
+        image: "/images/service-monthly-care.jpeg",
         imageAlt: "Monthly Care — Digital Steps",
         title: "Monthly Care",
         detail:
           "Content creation and management, ongoing profile updates, photos, and active presence maintenance.",
       },
       {
-        image: "/images/service-mini-website.jpg",
+        image: "/images/service-mini-website.jpeg",
         imageAlt: "Mini-Website — Digital Steps",
         title: "Mini-Website",
         detail:
@@ -135,28 +135,28 @@ const copy: Record<Language, PageCopy> = {
     servicesTitle: "Nos services essentiels.",
     services: [
       {
-        image: "/images/service-quick-map.jpg",
+        image: "/images/service-quick-map.jpeg",
         imageAlt: "Carte rapide — Digital Steps",
         title: "Carte rapide & lien WhatsApp",
         detail:
           "Création et positionnement de votre fiche sur Google Maps avec un lien de contact WhatsApp direct.",
       },
       {
-        image: "/images/service-local-presence.jpg",
+        image: "/images/service-local-presence.jpeg",
         imageAlt: "Visibilité locale — Digital Steps",
         title: "Visibilité locale",
         detail:
           "Optimisation complète de votre profil numérique pour aider les clients proches à vous trouver et vous faire confiance.",
       },
       {
-        image: "/images/service-monthly-care.jpg",
+        image: "/images/service-monthly-care.jpeg",
         imageAlt: "Suivi mensuel — Digital Steps",
         title: "Suivi mensuel",
         detail:
           "Création et gestion de contenu, mises à jour régulières du profil, photos et maintien d’une présence active.",
       },
       {
-        image: "/images/service-mini-website.jpg",
+        image: "/images/service-mini-website.jpeg",
         imageAlt: "Mini-site web — Digital Steps",
         title: "Mini-site web",
         detail:
@@ -197,28 +197,28 @@ const copy: Record<Language, PageCopy> = {
     servicesTitle: "خدماتنا الأساسية.",
     services: [
       {
-        image: "/images/service-quick-map.jpg",
+        image: "/images/service-quick-map.jpeg",
         imageAlt: "الخريطة السريعة — خطوات رقمية",
         title: "الخريطة السريعة وربط الواتساب (Quick Map)",
         detail:
           "إعداد وتثبيت موقع نشاطك على خرائط قوقل مع رابط تواصل مباشر.",
       },
       {
-        image: "/images/service-local-presence.jpg",
+        image: "/images/service-local-presence.jpeg",
         imageAlt: "الظهور المحلي — خطوات رقمية",
         title: "الظهور المحلي (Local Visibility)",
         detail:
           "تحسين شامل لملف نشاطك الرقمي لتسهيل وصول الزبائن إليك وبناء الثقة.",
       },
       {
-        image: "/images/service-monthly-care.jpg",
+        image: "/images/service-monthly-care.jpeg",
         imageAlt: "المتابعة الشهرية — خطوات رقمية",
         title: "المتابعة الشهرية (Monthly Care)",
         detail:
           "إدارة وصناعة المحتوى، تحديث البيانات والصور، والحفاظ على نشاط حساباتك.",
       },
       {
-        image: "/images/service-mini-website.jpg",
+        image: "/images/service-mini-website.jpeg",
         imageAlt: "الموقع المصغّر — خطوات رقمية",
         title: "الموقع المصغّر (Mini-Website)",
         detail:
@@ -243,9 +243,9 @@ const socialButtonStyle = {
   width: 52,
   height: 46,
   borderRadius: 12,
-  border: "1px solid rgba(133, 206, 224, 0.25)",
-  background: "#f6f7f6",
-  color: "#0b1d2e",
+  border: "1px solid rgba(148, 163, 184, 0.24)",
+  background: "#eef2f6",
+  color: "#152238",
   display: "inline-flex",
   alignItems: "center",
   justifyContent: "center",
@@ -271,11 +271,49 @@ export default function DigitalStepsPage() {
       style={{
         minHeight: "100vh",
         background:
-          "radial-gradient(circle at 85% 8%, rgba(18, 168, 196, 0.18), transparent 40%), linear-gradient(180deg, #07131f 0%, #0b1d2e 55%, #07131f 100%)",
-        color: "#eef6fa",
+          "radial-gradient(ellipse at 18% 0%, rgba(56, 189, 248, 0.12), transparent 48%), radial-gradient(ellipse at 86% 18%, rgba(129, 140, 248, 0.11), transparent 46%), linear-gradient(180deg, #0f172a 0%, #172236 52%, #111927 100%)",
+        color: "#e6edf5",
         padding: "clamp(1.5rem, 4vw, 3rem) clamp(1.25rem, 4vw, 3.5rem)",
       }}
     >
+      <style>{`
+        .ds-services-grid {
+          margin-top: 24px;
+          display: grid;
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+          gap: 16px;
+        }
+        .ds-service-card {
+          min-width: 0;
+          overflow: hidden;
+          border-radius: 14px;
+          border: 1px solid rgba(148, 163, 184, 0.2);
+          background: rgba(23, 36, 56, 0.88);
+          box-shadow: 0 12px 32px rgba(2, 6, 23, 0.28);
+          display: flex;
+          flex-direction: column;
+        }
+        .ds-service-body {
+          padding: 18px;
+          overflow-wrap: anywhere;
+        }
+        @media (max-width: 900px) {
+          .ds-services-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+          }
+        }
+        @media (max-width: 640px) {
+          .ds-services-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
+          }
+          .ds-service-body {
+            padding: 12px;
+          }
+        }
+      `}</style>
+
       <div style={{ maxWidth: 1120, margin: "0 auto" }}>
         {/* Clean header: logo + back link + language switcher only */}
         <header
@@ -286,7 +324,7 @@ export default function DigitalStepsPage() {
             justifyContent: "space-between",
             gap: 16,
             paddingBottom: 24,
-            borderBottom: "1px solid rgba(133, 206, 224, 0.18)",
+            borderBottom: "1px solid rgba(148, 163, 184, 0.18)",
           }}
         >
           <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
@@ -294,13 +332,13 @@ export default function DigitalStepsPage() {
               style={{
                 width: 56,
                 height: 56,
-                borderRadius: 12,
-                background: "#f6f7f6",
-                border: "1px solid rgba(92, 225, 230, 0.45)",
+                borderRadius: 14,
+                background: "#eef2f6",
+                border: "1px solid rgba(148, 163, 184, 0.35)",
                 display: "grid",
                 placeItems: "center",
                 padding: 6,
-                boxShadow: "0 0 24px rgba(92, 225, 230, 0.22)",
+                boxShadow: "0 10px 28px rgba(2, 6, 23, 0.3)",
                 flexShrink: 0,
               }}
             >
@@ -322,7 +360,7 @@ export default function DigitalStepsPage() {
                 style={{
                   display: "inline-flex",
                   alignItems: "center",
-                  color: "#5ce1e6",
+                  color: "#67d4e8",
                   fontSize: 13,
                   fontWeight: 600,
                   letterSpacing: "0.04em",
@@ -336,7 +374,7 @@ export default function DigitalStepsPage() {
                   fontSize: 19,
                   fontWeight: 700,
                   letterSpacing: "-0.02em",
-                  color: "#eef6fa",
+                  color: "#f1f5f9",
                 }}
               >
                 {t.heroTitle}
@@ -361,13 +399,14 @@ export default function DigitalStepsPage() {
                     minWidth: 42,
                     minHeight: 36,
                     padding: "0 10px",
+                    borderRadius: 8,
                     border: active
-                      ? "1px solid #5ce1e6"
-                      : "1px solid rgba(133, 206, 224, 0.25)",
+                      ? "1px solid #67d4e8"
+                      : "1px solid rgba(148, 163, 184, 0.25)",
                     background: active
-                      ? "rgba(92, 225, 230, 0.16)"
-                      : "transparent",
-                    color: active ? "#eef6fa" : "#9bc0d3",
+                      ? "rgba(103, 212, 232, 0.16)"
+                      : "rgba(30, 41, 59, 0.45)",
+                    color: active ? "#f8fafc" : "#9fb0c5",
                     cursor: "pointer",
                     fontSize: 13,
                     fontWeight: 600,
@@ -387,9 +426,9 @@ export default function DigitalStepsPage() {
             position: "relative",
             overflow: "hidden",
             borderRadius: 16,
-            border: "1px solid rgba(92, 225, 230, 0.3)",
-            background: "#07131f",
-            boxShadow: "0 24px 70px rgba(0, 0, 0, 0.4)",
+            border: "1px solid rgba(148, 163, 184, 0.24)",
+            background: "#162136",
+            boxShadow: "0 20px 56px rgba(2, 6, 23, 0.36)",
           }}
         >
           <img
@@ -410,15 +449,15 @@ export default function DigitalStepsPage() {
               alignItems: "center",
               justifyContent: "space-between",
               gap: 10,
-              background: "rgba(7, 19, 31, 0.9)",
-              borderTop: "1px solid rgba(133, 206, 224, 0.16)",
+              background: "rgba(20, 31, 49, 0.94)",
+              borderTop: "1px solid rgba(148, 163, 184, 0.16)",
               fontSize: 13,
-              color: "#cbe2ee",
+              color: "#cbd5e1",
             }}
           >
             <span
               style={{
-                color: "#5ce1e6",
+                color: "#67d4e8",
                 fontWeight: 700,
                 letterSpacing: "0.12em",
                 textTransform: "uppercase",
@@ -435,17 +474,18 @@ export default function DigitalStepsPage() {
           aria-labelledby="about-digital-steps"
           style={{
             marginTop: 28,
+            borderRadius: 16,
             padding: "clamp(1.75rem, 4vw, 3rem)",
-            border: "1px solid rgba(133, 206, 224, 0.22)",
-            background: "rgba(9, 24, 38, 0.78)",
-            backdropFilter: "blur(12px)",
-            boxShadow: "0 24px 80px rgba(0, 0, 0, 0.35)",
+            border: "1px solid rgba(148, 163, 184, 0.2)",
+            background: "rgba(23, 36, 56, 0.84)",
+            backdropFilter: "blur(10px)",
+            boxShadow: "0 18px 48px rgba(2, 6, 23, 0.28)",
           }}
         >
           <p
             style={{
               margin: "0 0 10px",
-              color: "#5ce1e6",
+              color: "#67d4e8",
               fontSize: 13,
               fontWeight: 600,
               letterSpacing: "0.16em",
@@ -463,6 +503,7 @@ export default function DigitalStepsPage() {
               fontWeight: 600,
               letterSpacing: "-0.03em",
               lineHeight: 1.1,
+              color: "#f8fafc",
             }}
           >
             {t.heroTitle}
@@ -472,7 +513,7 @@ export default function DigitalStepsPage() {
             style={{
               margin: "14px 0 0",
               maxWidth: "65ch",
-              color: "#cbe2ee",
+              color: "#d4dee9",
               fontSize: "1.12rem",
               fontWeight: 500,
               lineHeight: 1.6,
@@ -485,11 +526,11 @@ export default function DigitalStepsPage() {
             style={{
               marginTop: 22,
               paddingTop: 22,
-              borderTop: "1px solid rgba(133, 206, 224, 0.14)",
+              borderTop: "1px solid rgba(148, 163, 184, 0.16)",
               display: "grid",
               gap: 12,
               maxWidth: "68ch",
-              color: "#b7cedb",
+              color: "#b7c5d4",
               fontSize: "1.02rem",
               lineHeight: 1.7,
             }}
@@ -504,9 +545,10 @@ export default function DigitalStepsPage() {
           <div
             style={{
               marginTop: 24,
+              borderRadius: 12,
               padding: "18px 20px",
-              border: "1px solid rgba(92, 225, 230, 0.3)",
-              background: "rgba(18, 109, 139, 0.14)",
+              border: "1px solid rgba(103, 212, 232, 0.28)",
+              background: "rgba(30, 58, 84, 0.45)",
             }}
           >
             <h2
@@ -514,7 +556,7 @@ export default function DigitalStepsPage() {
                 margin: "0 0 6px",
                 fontSize: "1rem",
                 fontWeight: 600,
-                color: "#5ce1e6",
+                color: "#7dd8e8",
               }}
             >
               {t.whyTitle}
@@ -522,7 +564,7 @@ export default function DigitalStepsPage() {
             <p
               style={{
                 margin: 0,
-                color: "#dbecf4",
+                color: "#dbe5ef",
                 fontSize: "0.96rem",
                 lineHeight: 1.6,
               }}
@@ -537,15 +579,16 @@ export default function DigitalStepsPage() {
           aria-labelledby="services-title"
           style={{
             marginTop: 28,
+            borderRadius: 16,
             padding: "clamp(1.75rem, 4vw, 3rem)",
-            border: "1px solid rgba(133, 206, 224, 0.22)",
-            background: "rgba(9, 24, 38, 0.72)",
+            border: "1px solid rgba(148, 163, 184, 0.2)",
+            background: "rgba(21, 33, 52, 0.82)",
           }}
         >
           <p
             style={{
               margin: "0 0 10px",
-              color: "#5ce1e6",
+              color: "#67d4e8",
               fontSize: 13,
               fontWeight: 600,
               letterSpacing: "0.16em",
@@ -562,35 +605,19 @@ export default function DigitalStepsPage() {
               fontSize: "clamp(1.6rem, 3vw, 2.25rem)",
               fontWeight: 600,
               letterSpacing: "-0.025em",
+              color: "#f8fafc",
             }}
           >
             {t.servicesTitle}
           </h2>
 
-          <div
-            style={{
-              marginTop: 24,
-              display: "grid",
-              gridTemplateColumns: "repeat(auto-fit, minmax(230px, 1fr))",
-              gap: 18,
-            }}
-          >
+          <div className="ds-services-grid">
             {t.services.map((service) => (
-              <article
-                key={service.title}
-                style={{
-                  overflow: "hidden",
-                  borderRadius: 12,
-                  border: "1px solid rgba(133, 206, 224, 0.2)",
-                  background: "rgba(6, 17, 28, 0.82)",
-                  display: "flex",
-                  flexDirection: "column",
-                }}
-              >
+              <article key={service.title} className="ds-service-card">
                 <div
                   style={{
                     aspectRatio: "1 / 1",
-                    background: "#081726",
+                    background: "#131e30",
                     display: "grid",
                     placeItems: "center",
                   }}
@@ -606,13 +633,14 @@ export default function DigitalStepsPage() {
                     }}
                   />
                 </div>
-                <div style={{ padding: 20 }}>
+                <div className="ds-service-body">
                   <h3
                     style={{
                       margin: "0 0 8px",
-                      fontSize: "1.08rem",
+                      fontSize: "clamp(0.95rem, 1.2vw, 1.08rem)",
                       fontWeight: 600,
-                      color: "#eef6fa",
+                      color: "#f1f5f9",
+                      lineHeight: 1.35,
                     }}
                   >
                     {service.title}
@@ -620,9 +648,9 @@ export default function DigitalStepsPage() {
                   <p
                     style={{
                       margin: 0,
-                      color: "#9cb7c7",
-                      fontSize: "0.95rem",
-                      lineHeight: 1.6,
+                      color: "#a8b8ca",
+                      fontSize: "clamp(0.82rem, 1vw, 0.94rem)",
+                      lineHeight: 1.55,
                     }}
                   >
                     {service.detail}
@@ -638,9 +666,10 @@ export default function DigitalStepsPage() {
           aria-labelledby="contact-title"
           style={{
             marginTop: 28,
+            borderRadius: 16,
             padding: "clamp(1.75rem, 4vw, 2.75rem)",
-            border: "1px solid rgba(133, 206, 224, 0.22)",
-            background: "rgba(9, 24, 38, 0.78)",
+            border: "1px solid rgba(148, 163, 184, 0.2)",
+            background: "rgba(23, 36, 56, 0.84)",
             display: "flex",
             flexDirection: "column",
             alignItems: "center",
@@ -653,7 +682,7 @@ export default function DigitalStepsPage() {
               margin: 0,
               fontSize: "clamp(1.5rem, 2.8vw, 2rem)",
               fontWeight: 700,
-              color: "#eef6fa",
+              color: "#f8fafc",
             }}
           >
             {t.contactHeading}
@@ -677,9 +706,9 @@ export default function DigitalStepsPage() {
                 width: 64,
                 height: 46,
                 borderRadius: 12,
-                border: "1px solid #5ce1e6",
-                background: "linear-gradient(135deg, #126d8b 0%, #1d5fd6 100%)",
-                color: "#ffffff",
+                border: "1px solid rgba(103, 212, 232, 0.55)",
+                background: "linear-gradient(135deg, #1d5b7a 0%, #2b599e 100%)",
+                color: "#f8fafc",
                 display: "inline-flex",
                 alignItems: "center",
                 justifyContent: "center",
@@ -798,13 +827,13 @@ export default function DigitalStepsPage() {
           style={{
             marginTop: 32,
             paddingTop: 24,
-            borderTop: "1px solid rgba(133, 206, 224, 0.18)",
+            borderTop: "1px solid rgba(148, 163, 184, 0.18)",
             display: "flex",
             flexDirection: "column",
             alignItems: "center",
             gap: 6,
             textAlign: "center",
-            color: "#9cb7c7",
+            color: "#9fb0c5",
             fontSize: 14,
             lineHeight: 1.6,
           }}
@@ -815,7 +844,7 @@ export default function DigitalStepsPage() {
             <Link
               href="/"
               style={{
-                color: "#5ce1e6",
+                color: "#67d4e8",
                 textDecoration: "none",
                 fontWeight: 600,
               }}
