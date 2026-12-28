@@ -13,8 +13,11 @@ const LINKEDIN_URL = FACEBOOK_URL;
 const YOUTUBE_URL = FACEBOOK_URL;
 const TIKTOK_URL = FACEBOOK_URL;
 
+const BANNER_IMAGE = "/images/digital-steps-banner.jpg";
+
 interface ServiceItem {
-  icon: string;
+  image: string;
+  imageAlt: string;
   title: string;
   detail: string;
 }
@@ -22,6 +25,9 @@ interface ServiceItem {
 interface PageCopy {
   backToGharmax: string;
   languageLabel: string;
+  bannerAlt: string;
+  bannerEyebrow: string;
+  bannerCaption: string;
   heroTitle: string;
   heroSubtitle: string;
   aboutEyebrow: string;
@@ -48,6 +54,10 @@ const copy: Record<Language, PageCopy> = {
   EN: {
     backToGharmax: "← Back to Gharmax",
     languageLabel: "Choose language",
+    bannerAlt: "Digital Steps for Business — Your partner in digital presence and growth",
+    bannerEyebrow: "Gharmax Media Unit",
+    bannerCaption:
+      "Content · Social Media · Local Visibility · Websites · Campaigns",
     heroTitle: "Digital Steps",
     heroSubtitle:
       "Digital Steps provides integrated digital media solutions: content, social media, visibility, websites, and campaigns.",
@@ -63,25 +73,29 @@ const copy: Record<Language, PageCopy> = {
     servicesTitle: "Our core services.",
     services: [
       {
-        icon: "📍",
+        image: "/images/service-quick-map.jpg",
+        imageAlt: "Quick Map — Digital Steps",
         title: "Quick Map & WhatsApp Connection",
         detail:
           "Setting up your business pin on Google Maps with a direct WhatsApp contact link.",
       },
       {
-        icon: "🔍",
+        image: "/images/service-local-presence.jpg",
+        imageAlt: "Local Presence — Digital Steps",
         title: "Local Visibility",
         detail:
           "Comprehensive optimization of your digital business profile to help nearby customers find and trust you.",
       },
       {
-        icon: "📱",
+        image: "/images/service-monthly-care.jpg",
+        imageAlt: "Monthly Care — Digital Steps",
         title: "Monthly Care",
         detail:
           "Content creation and management, ongoing profile updates, photos, and active presence maintenance.",
       },
       {
-        icon: "🌐",
+        image: "/images/service-mini-website.jpg",
+        imageAlt: "Mini-Website — Digital Steps",
         title: "Mini-Website",
         detail:
           "A clean, responsive digital storefront to showcase your services and receive inquiries.",
@@ -102,6 +116,10 @@ const copy: Record<Language, PageCopy> = {
   FR: {
     backToGharmax: "← Retour à Gharmax",
     languageLabel: "Choisir la langue",
+    bannerAlt: "Digital Steps pour les entreprises — Votre partenaire de présence et de croissance numérique",
+    bannerEyebrow: "Pôle Médias Gharmax",
+    bannerCaption:
+      "Contenu · Réseaux sociaux · Visibilité locale · Sites web · Campagnes",
     heroTitle: "Digital Steps",
     heroSubtitle:
       "Solutions médias numériques intégrées : contenu, réseaux sociaux, visibilité, sites web et campagnes.",
@@ -117,25 +135,29 @@ const copy: Record<Language, PageCopy> = {
     servicesTitle: "Nos services essentiels.",
     services: [
       {
-        icon: "📍",
+        image: "/images/service-quick-map.jpg",
+        imageAlt: "Carte rapide — Digital Steps",
         title: "Carte rapide & lien WhatsApp",
         detail:
           "Création et positionnement de votre fiche sur Google Maps avec un lien de contact WhatsApp direct.",
       },
       {
-        icon: "🔍",
+        image: "/images/service-local-presence.jpg",
+        imageAlt: "Visibilité locale — Digital Steps",
         title: "Visibilité locale",
         detail:
           "Optimisation complète de votre profil numérique pour aider les clients proches à vous trouver et vous faire confiance.",
       },
       {
-        icon: "📱",
+        image: "/images/service-monthly-care.jpg",
+        imageAlt: "Suivi mensuel — Digital Steps",
         title: "Suivi mensuel",
         detail:
           "Création et gestion de contenu, mises à jour régulières du profil, photos et maintien d’une présence active.",
       },
       {
-        icon: "🌐",
+        image: "/images/service-mini-website.jpg",
+        imageAlt: "Mini-site web — Digital Steps",
         title: "Mini-site web",
         detail:
           "Une vitrine numérique épurée et réactive pour présenter vos services et recevoir les demandes.",
@@ -156,6 +178,10 @@ const copy: Record<Language, PageCopy> = {
   AR: {
     backToGharmax: "العودة إلى قرماكس →",
     languageLabel: "اختر اللغة",
+    bannerAlt: "خطوات رقمية للأعمال — شريكك في التواجد والنمو الرقمي",
+    bannerEyebrow: "وحدة الإعلام · قرماكس",
+    bannerCaption:
+      "محتوى · تواصل اجتماعي · ظهور محلي · مواقع · حملات",
     heroTitle: "خطوات رقمية",
     heroSubtitle:
       "نقدّم في خطوات رقمية حلولاً رقمية متكاملة: محتوى، تواصل اجتماعي، ظهور محلي، مواقع، وحملات.",
@@ -171,25 +197,29 @@ const copy: Record<Language, PageCopy> = {
     servicesTitle: "خدماتنا الأساسية.",
     services: [
       {
-        icon: "📍",
+        image: "/images/service-quick-map.jpg",
+        imageAlt: "الخريطة السريعة — خطوات رقمية",
         title: "الخريطة السريعة وربط الواتساب (Quick Map)",
         detail:
           "إعداد وتثبيت موقع نشاطك على خرائط قوقل مع رابط تواصل مباشر.",
       },
       {
-        icon: "🔍",
+        image: "/images/service-local-presence.jpg",
+        imageAlt: "الظهور المحلي — خطوات رقمية",
         title: "الظهور المحلي (Local Visibility)",
         detail:
           "تحسين شامل لملف نشاطك الرقمي لتسهيل وصول الزبائن إليك وبناء الثقة.",
       },
       {
-        icon: "📱",
+        image: "/images/service-monthly-care.jpg",
+        imageAlt: "المتابعة الشهرية — خطوات رقمية",
         title: "المتابعة الشهرية (Monthly Care)",
         detail:
           "إدارة وصناعة المحتوى، تحديث البيانات والصور، والحفاظ على نشاط حساباتك.",
       },
       {
-        icon: "🌐",
+        image: "/images/service-mini-website.jpg",
+        imageAlt: "الموقع المصغّر — خطوات رقمية",
         title: "الموقع المصغّر (Mini-Website)",
         detail:
           "واجهة رقمية احترافية ومتجاوبة لعرض خدماتك واستقبال الطلبات.",
@@ -350,6 +380,56 @@ export default function DigitalStepsPage() {
           </div>
         </header>
 
+        {/* Cover / Banner */}
+        <figure
+          style={{
+            margin: "24px 0 0",
+            position: "relative",
+            overflow: "hidden",
+            borderRadius: 16,
+            border: "1px solid rgba(92, 225, 230, 0.3)",
+            background: "#07131f",
+            boxShadow: "0 24px 70px rgba(0, 0, 0, 0.4)",
+          }}
+        >
+          <img
+            src={BANNER_IMAGE}
+            alt={t.bannerAlt}
+            style={{
+              display: "block",
+              width: "100%",
+              height: "clamp(220px, 36vw, 420px)",
+              objectFit: "cover",
+            }}
+          />
+          <figcaption
+            style={{
+              padding: "14px 20px",
+              display: "flex",
+              flexWrap: "wrap",
+              alignItems: "center",
+              justifyContent: "space-between",
+              gap: 10,
+              background: "rgba(7, 19, 31, 0.9)",
+              borderTop: "1px solid rgba(133, 206, 224, 0.16)",
+              fontSize: 13,
+              color: "#cbe2ee",
+            }}
+          >
+            <span
+              style={{
+                color: "#5ce1e6",
+                fontWeight: 700,
+                letterSpacing: "0.12em",
+                textTransform: "uppercase",
+              }}
+            >
+              {t.bannerEyebrow}
+            </span>
+            <span>{t.bannerCaption}</span>
+          </figcaption>
+        </figure>
+
         {/* 1. About Digital Steps */}
         <section
           aria-labelledby="about-digital-steps"
@@ -492,44 +572,62 @@ export default function DigitalStepsPage() {
               marginTop: 24,
               display: "grid",
               gridTemplateColumns: "repeat(auto-fit, minmax(230px, 1fr))",
-              gap: 16,
+              gap: 18,
             }}
           >
             {t.services.map((service) => (
               <article
                 key={service.title}
                 style={{
-                  padding: 22,
-                  border: "1px solid rgba(133, 206, 224, 0.18)",
-                  background: "rgba(6, 17, 28, 0.75)",
+                  overflow: "hidden",
+                  borderRadius: 12,
+                  border: "1px solid rgba(133, 206, 224, 0.2)",
+                  background: "rgba(6, 17, 28, 0.82)",
+                  display: "flex",
+                  flexDirection: "column",
                 }}
               >
                 <div
-                  aria-hidden="true"
-                  style={{ fontSize: 22, marginBottom: 10 }}
+                  style={{
+                    aspectRatio: "1 / 1",
+                    background: "#081726",
+                    display: "grid",
+                    placeItems: "center",
+                  }}
                 >
-                  {service.icon}
+                  <img
+                    src={service.image}
+                    alt={service.imageAlt}
+                    style={{
+                      width: "100%",
+                      height: "100%",
+                      objectFit: "cover",
+                      display: "block",
+                    }}
+                  />
                 </div>
-                <h3
-                  style={{
-                    margin: "0 0 8px",
-                    fontSize: "1.08rem",
-                    fontWeight: 600,
-                    color: "#eef6fa",
-                  }}
-                >
-                  {service.title}
-                </h3>
-                <p
-                  style={{
-                    margin: 0,
-                    color: "#9cb7c7",
-                    fontSize: "0.95rem",
-                    lineHeight: 1.6,
-                  }}
-                >
-                  {service.detail}
-                </p>
+                <div style={{ padding: 20 }}>
+                  <h3
+                    style={{
+                      margin: "0 0 8px",
+                      fontSize: "1.08rem",
+                      fontWeight: 600,
+                      color: "#eef6fa",
+                    }}
+                  >
+                    {service.title}
+                  </h3>
+                  <p
+                    style={{
+                      margin: 0,
+                      color: "#9cb7c7",
+                      fontSize: "0.95rem",
+                      lineHeight: 1.6,
+                    }}
+                  >
+                    {service.detail}
+                  </p>
+                </div>
               </article>
             ))}
           </div>
