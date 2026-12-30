@@ -255,7 +255,7 @@ export default function HomepageContent() {
             href="/digital-steps"
             className={`${styles.productCard} ${styles.featuredCard}`}
           >
-            <span className={styles.cardStatus}>{t.inDevelopment}</span>
+            <span className={styles.cardStatus}>{t.featured}</span>
             <img
               src="/images/digital-steps-logo.svg"
               alt={t.digitalStepsTitle}
