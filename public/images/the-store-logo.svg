@@ -1,0 +1,44 @@
+<svg width="2048" height="2048" viewBox="0 0 2048 2048" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pinGradient" x1="520" y1="300" x2="1520" y2="1740" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="55%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Map-pin outer body with transparent circular dial cutout (even-odd) -->
+  <path
+    fill-rule="evenodd"
+    clip-rule="evenodd"
+    d="M1496.8 1219.4L1058.7 1780.1A44 44 0 0 1 989.3 1780.1L551.2 1219.4A600 600 0 1 1 1496.8 1219.4ZM1024 405A445 445 0 1 0 1024 1295A445 445 0 1 0 1024 405Z"
+    fill="url(#pinGradient)"
+  />
+
+  <!-- Inner compass ring -->
+  <circle cx="1024" cy="850" r="392" stroke="#0F2942" stroke-width="22"/>
+
+  <!-- Cardinal compass ticks (N, E, S, W) -->
+  <path d="M1024 470L1044 528H1004L1024 470Z" fill="#059669"/>
+  <rect x="1352" y="838" width="46" height="24" rx="12" fill="#0F2942"/>
+  <rect x="1012" y="1178" width="24" height="46" rx="12" fill="#0F2942"/>
+  <rect x="650" y="838" width="46" height="24" rx="12" fill="#0F2942"/>
+
+  <!-- Diagonal minor ticks (NW, SE) -->
+  <circle cx="775" cy="601" r="14" fill="#0F2942" opacity="0.45"/>
+  <circle cx="1273" cy="1099" r="14" fill="#0F2942" opacity="0.45"/>
+
+  <!-- Precision 4-facet compass needle (angled NE-SW) -->
+  <!-- North-left facet -->
+  <polygon points="1264,610 950,776 1024,850" fill="#10B981"/>
+  <!-- North-right facet -->
+  <polygon points="1264,610 1024,850 1098,924" fill="#059669"/>
+  <!-- South-left facet -->
+  <polygon points="784,1090 1024,850 950,776" fill="#1E466E"/>
+  <!-- South-right facet -->
+  <polygon points="784,1090 1098,924 1024,850" fill="#0F2942"/>
+
+  <!-- Center compass pivot -->
+  <circle cx="1024" cy="850" r="54" fill="#FFFFFF"/>
+  <circle cx="1024" cy="850" r="26" fill="#0F2942"/>
+</svg>

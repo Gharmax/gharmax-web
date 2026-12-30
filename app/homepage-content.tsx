@@ -21,6 +21,8 @@ interface PageCopy {
   rsdBody: string;
   digitalStepsTitle: string;
   digitalStepsBody: string;
+  theStoreTitle: string;
+  theStoreBody: string;
   nextProduct: string;
   nextProductBody: string;
   contactLink: string;
@@ -50,6 +52,8 @@ const copy: Record<Language, PageCopy> = {
     rsdBody: "Rashid for Social Development — community programs, outreach, and public initiatives.",
     digitalStepsTitle: "Digital Steps",
     digitalStepsBody: "Structured digital transformation, guided workflows, and connected operational milestones.",
+    theStoreTitle: "TheStore",
+    theStoreBody: "Local business directory and map discovery for verified services, ratings, and directions.",
     nextProduct: "Coming soon",
     nextProductBody: "More connected-care tools are on the way.",
     contactLink: "Get in touch",
@@ -77,6 +81,8 @@ const copy: Record<Language, PageCopy> = {
     rsdBody: "Rashid for Social Development — programmes communautaires, sensibilisation et initiatives publiques.",
     digitalStepsTitle: "Digital Steps",
     digitalStepsBody: "Transformation numérique structurée, parcours guidés et étapes opérationnelles connectées.",
+    theStoreTitle: "TheStore",
+    theStoreBody: "Annuaire local d’entreprises et découverte sur carte avec services vérifiés, avis et itinéraires.",
     nextProduct: "Bientôt disponible",
     nextProductBody: "D’autres outils de soins connectés arrivent prochainement.",
     contactLink: "Nous contacter",
@@ -104,6 +110,8 @@ const copy: Record<Language, PageCopy> = {
     rsdBody: "مؤسسة راشد للتنمية الاجتماعية — برامج مجتمعية ومبادرات عامة.",
     digitalStepsTitle: "Digital Steps",
     digitalStepsBody: "تحول رقمي منظم ومسارات عمل متدرجة تربط المراحل التشغيلية بوضوح.",
+    theStoreTitle: "TheStore",
+    theStoreBody: "دليل محلي للأعمال واكتشاف الخرائط للخدمات الموثقة والتقييمات والاتجاهات.",
     nextProduct: "قريباً",
     nextProductBody: "المزيد من أدوات الرعاية المترابطة في الطريق.",
     contactLink: "تواصل معنا",
@@ -259,15 +267,31 @@ export default function HomepageContent() {
             </div>
           </Link>
 
-          {[1, 2].map((slot) => (
-            <div key={slot} className={styles.productCard}>
-              <span className={styles.cardStatus}>{t.inDevelopment}</span>
-              <div className={styles.futureCopy}>
-                <h3>{t.nextProduct}</h3>
-                <p>{t.nextProductBody}</p>
-              </div>
+          <a
+            href="https://thestore-silk.vercel.app/"
+            target="_blank"
+            rel="noreferrer"
+            className={`${styles.productCard} ${styles.featuredCard}`}
+          >
+            <span className={styles.cardStatus}>{t.featured}</span>
+            <img
+              src="/images/the-store-logo.svg"
+              alt={t.theStoreTitle}
+              className={styles.carthageLogo}
+            />
+            <div className={styles.cardCopy}>
+              <h3>{t.theStoreTitle}</h3>
+              <p>{t.theStoreBody}</p>
             </div>
-          ))}
+          </a>
+
+          <div className={styles.productCard}>
+            <span className={styles.cardStatus}>{t.inDevelopment}</span>
+            <div className={styles.futureCopy}>
+              <h3>{t.nextProduct}</h3>
+              <p>{t.nextProductBody}</p>
+            </div>
+          </div>
         </div>
       </section>
 
