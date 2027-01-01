@@ -110,7 +110,7 @@ const copy: Record<Language, PageCopy> = {
     youtubeLabel: "YouTube",
     tiktokLabel: "TikTok",
     mailSubject: "Digital Steps Inquiry",
-    copyright: "© 2026 Digital Steps. All rights reserved.",
+    copyright: "© 2027 Digital Steps. All rights reserved.",
     hostedBy: "Hosted & operated by",
   },
   FR: {
@@ -172,7 +172,7 @@ const copy: Record<Language, PageCopy> = {
     youtubeLabel: "YouTube",
     tiktokLabel: "TikTok",
     mailSubject: "Demande Digital Steps",
-    copyright: "© 2026 Digital Steps. Tous droits réservés.",
+    copyright: "© 2027 Digital Steps. Tous droits réservés.",
     hostedBy: "Hébergé et géré par",
   },
   AR: {
@@ -234,7 +234,7 @@ const copy: Record<Language, PageCopy> = {
     youtubeLabel: "يوتيوب",
     tiktokLabel: "تيك توك",
     mailSubject: "استفسار حول خطوات رقمية",
-    copyright: "© 2026 خطوات رقمية. جميع الحقوق محفوظة.",
+    copyright: "© 2027 خطوات رقمية. جميع الحقوق محفوظة.",
     hostedBy: "مستضاف ومُدار بواسطة",
   },
 };

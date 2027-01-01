@@ -323,7 +323,7 @@ export default function HomepageContent() {
 
         <footer className={styles.footer}>
           <p className={styles.copyright}>
-            © 2026 GHARMAX. {t.rightsReserved}
+            © 2027 GHARMAX. {t.rightsReserved}
           </p>
           <p className={styles.footerSlogan}>{t.aboutTitle}</p>
         </footer>
